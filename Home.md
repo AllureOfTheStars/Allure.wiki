@@ -1,1 +1,3 @@
-Welcome to the LambdaHack wiki!
+Hello!
+
+This wiki is intended for design brain-storming, plans and content for the new game I'm developing based on the versatile LambdaHack engine. If you have a wild or vague idea or a non-conclusive comment, that's also the place to put it. OTOH, concrete feature requests and any bug reports are best reported using the Issues interface. If you are mainly concerned with the original LambdaHack game, please use the page of its original author at [[https://github.com/kosmikus/LambdaHack]]. Have fun!
