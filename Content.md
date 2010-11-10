@@ -4,7 +4,7 @@ The world design should be guided by gameplay considerations, while remaining co
 
 The primary gameplay qualities that should influence world building are originality, distinct mood, replayability, open and emergent gameplay, the sense of owning and building something. Second come immersion, attachment to the heroes, good story linked with game milestones the player looks forward to, player comfort.  The setting should also contribute to the ease of developing, extending and modding the game, so it should be simple and accessible, within reason.
 
-* [[general background]]
+* [[general setting]]
 
 * [[history background]]
 
