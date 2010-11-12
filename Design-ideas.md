@@ -10,13 +10,25 @@ The game will be at the same time a dungeon crawler, squad combat game and tower
 
 See the general guidelines for the world creation at the start of the [[content]] page.
 
+### Heroes' backstory
+
 ## Gameplay
 
-### Squad
+### Game milestones
 
-4--10, denoted on map by digits. How many is too many? Constant number or variable? Changing only at game milestones, or at any time? Old members always kept or can be sacked or killed by enemies? New members hired from a pool or joining rarely on their own accord?  Accepting a new member a no-brainer or can there be disadvantages?
+### Squad membership
 
-*Tentative:* For the mood and player's attachment to the heros: no sacking, even no dying. Game ends if even one hero dies. Normally, heroes don't die, but get unconscious. If all are unconscious, the game ends, too. For now let the squad size be constant throughout the game, but configurable at the start and let's experiment.
+Are old members always kept forever or can they be sacked or killed by enemies? 
+
+*Tentative:* For the mood and player's attachment to heroes: no sacking and even no dying. Game ends if even one hero dies. Normally, heroes don't die, but get unconscious. If all are unconscious, the game ends, too.
+
+How many members? Constant number or variable? Changing only at game milestones, or at any time? All members take part in all battles? New members hired from a pool or joining rarely on their own accord?  Accepting a new member a no-brainer or can there be disadvantages?
+
+4--10 members, denoted on map by digits. Too early to answer the detailed questions. Initially, let the squad size be constant throughout the game, but configurable at the start and let's experiment.
+
+### Squad movement
+
+### Combat
 
 ## Technicalities
 
@@ -38,4 +50,4 @@ Gtk for UI, because it has mouse, menus, fonts and sensible keys encoding. Let's
 
 ConfigFile for configuration and perhaps also items data and some other content. Some data will be probably procedurally rebalanced, just as monster data in UnAngband, so the read/write functionality of ConfigFile is very handy. Any non-binary content, in general, should be stored in separate files in a human-readable way. Ideally, save games and high scores, too. 
 
-For random numbers, let's try some simple dynamic processes, so that if a map section is filled by terrain randomly, it will sometimes look intriguingly fractal-like. Also, it's boring when the size of monster waves, in the long run, matches the bell curve. It's much more fun when there are curious patterns and irregularities and no guarantee they will eventually even out. Instead let the player grow stronger from the extra look/EXP, to compensate that in this particular game the chaos is throwing at him large monster waves regularly.
+For random numbers, let's try some simple dynamic processes, so that if a map section is filled by terrain randomly, it will sometimes look intriguingly fractal-like. Also, it's boring when the size of monster waves, in the long run, matches the bell curve. It's much more fun when there are curious patterns and irregularities and no guarantee they will eventually even out. Instead let the player grow stronger from the extra look/EXP, to compensate for the chaos regularly throwing at him large monster waves in this particular game instance. So, the game has to be partially dynamically self-balancing, which is a nice property for lazy developer, anyway.
