@@ -16,6 +16,14 @@ See the general guidelines for the world creation at the start of the [[content]
 
 ### Game milestones
 
+### Heroes
+
+They advance somehow. No learn-by doing, as this encourages micro-management. Experience/skill points/whatever divided equally between all members, regardless if they killed any enemy, etc., or we get another temptation for micro-management. Generally, the player has to be very free in how he advances a particular hero. Fixed limitations implied by the backstory of a hero are acceptable. Easily surmountable ones, like the need to amass a certain number of common objects, are OK too, but beware of the grind (better occasional grind than constant micro-management, though).
+
+### Enemies
+
+*Tentative:* Procedurally generated. The letter that denotes an enemy is assigned according to a dominant characteristics. Ideally the one of the main characteristics that is most harmful to the player if he's caught unawares, but unfortunately, this depends on player gear, terrain, etc. Let the text descriptions have some procedurally-generated flavour too, consistent with the properties of the enemy.
+
 ### Squad membership
 
 Are old members always kept forever or can they be sacked or killed by enemies? 
