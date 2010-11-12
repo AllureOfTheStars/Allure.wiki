@@ -2,4 +2,4 @@
 
 * Let there be waves of monsters coming from lower levels to the next upper level at random intervals. Let the waves originate only from levels down to the deepest level where any monster killed by the player. After a wave comes to a level, the monsters mix and the next wave from this level will have monsters of mixed depth. The mixing may be involve monster killing weaklings, mating, forming squads.
 
-* Perhaps generate object bonuses and monster statistics from 5 random numbers, as discussed in [[issue 11 of LambdaHackhttps://github.com/Mikolaj/LambdaHack/issues#issue/11]]. That may work well with procedural monster generation based on monster\s intended level. Or it may not.
+* Perhaps generate object bonuses and monster statistics from 5 random numbers, as discussed in [[issue 11 of LambdaHack|https://github.com/Mikolaj/LambdaHack/issues#issue/11]]. That may work well with procedural monster generation based on monster\s intended level. Or it may not.
