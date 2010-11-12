@@ -12,6 +12,11 @@ See the general guidelines for the world creation at the start of the [[content]
 
 ## Gameplay
 
+### Squad
+
+4--10, denoted on map by digits. How many is too many? Constant number or variable? Changing only at game milestones, or at any time? Old members always kept or can be sacked or killed by enemies? New members hired from a pool or joining rarely on their own accord?  Accepting a new member a no-brainer or can there be disadvantages?
+
+*Tentative:* For the mood and player's attachment to the heros: no sacking, even no dying. Game ends if even one hero dies. Normally, heroes don't die, but get unconscious. If all are unconscious, the game ends, too. For now let the squad size be constant throughout the game, but configurable at the start and let's experiment.
 
 ## Technicalities
 
