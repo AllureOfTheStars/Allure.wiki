@@ -38,6 +38,8 @@ How many members? Constant number or variable? Changing only at game milestones,
 
 ### Combat
 
+There should be lots of melee which, given close quarters, is not that unnatural. Melee should usually be much more powerful than distance attacks,  otherwise it won't be used. Bigger damage or faster reload or limited ammo...
+
 ## Technicalities
 
 ### Display
