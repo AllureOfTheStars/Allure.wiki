@@ -26,7 +26,9 @@ They advance somehow. No learn-by doing, as this encourages micro-management. Ex
 
 ### Combat
 
-Melee is fun so there should be lots of melee. The setting and game rules should encourage it or it won't be used, because it puts heroes at greater risk. Possible in-game reasons to use melee: bigger damage against some foes, no reload time needed, limited ammo for ranged weapons, less attracting foes with noise, less risk of explosion, ricochet, decompression, destruction of enemy possessions. (BTW, intentional explosions and ricochets should be possible). Research is needed to see whether and why or why not contemporary urban combat soldiers ever use melee. The same for special forces.
+Melee is fun so there should be lots of melee. The setting and game rules should encourage it or it won't be used, because it puts heroes at greater risk. Possible in-game reasons to use melee: other weapons not available, limited ammo, no reload time needed, less noise attracting foes, less risk of explosion, ricochet, decompression, destruction of enemy possessions. (BTW, intentional explosions and ricochets should be possible). Additionally, terrain obstacles and temporary darkness prevent using ranged weapons at longer ranges, making melee more viable.
+
+Research is needed to see whether and why or why not contemporary infantry ever uses melee. The same for special forces. Hmm, Wikipedia says melee charges still scare enemies to this day, so perhaps, in game, foes should more likely be scared by melee charge. Long rifles are also supposed to be easily pushed aside in close quarters, so perhaps only pistols should be usable in hand to hand combat. New US bayonets are reported to easily penetrate bulletproof vests, which suggests Dune-like motives for using melee: at least for some foes, it should damage them more than bullets.
 
 Do all members take part in all battles?
 
