@@ -4,7 +4,7 @@ Generally, good guys are to the left, bad guys are to the right. Higher is easie
 
 ### Genre
 
-The game will be at the same time a dungeon crawler, squad combat game and tower defense. Inspiring free examples of the first two genres are [[UnAngband|http://unangband.blogspot.com]] and [[UFO: AI|http://ufoai.ninex.info]]. No tower defense game was a direct inspiration, but the tower defense mode of [[Dwarf Fortress|http://www.bay12games.com/dwarves]] has both dungeons and tactical combat, joined in a one of a kind game, far from dungeon crawlers and squad combat games.
+The game will be at the same time a dungeon crawler, squad combat game and tower defense. Inspiring free examples of the first two genres are [[UnAngband|http://unangband.blogspot.com]] and [[UFO: AI|http://ufoai.ninex.info]]. No tower defense game was a direct inspiration, but the tower defense mode of [[Dwarf Fortress|http://www.bay12games.com/dwarves]] has both dungeons and tactical combat, joined in a one of a kind game, far away from dungeon crawlers and squad combat games.
 
 ### Setting
 
@@ -18,41 +18,45 @@ See the general guidelines for the world creation at the start of the [[content]
 
 ### Heroes
 
-They advance somehow. No learn-by doing, as this encourages micro-management. Experience/skill points/whatever divided equally between all members, regardless if they killed any enemy, etc., or we get another temptation for micro-management. Generally, the player has to be very free in how he advances a particular hero. Fixed limitations implied by the backstory of a hero are acceptable. Easily surmountable ones, like the need to amass a certain number of common objects, are OK too, but beware of the grind (better occasional grind than constant micro-management, though).
+They advance somehow. No learn-by doing, as this encourages micro-management. Experience/skill points/whatever divided equally between all members, regardless if they've killed any enemy or done anything, or we get another source of micro-management temptation. Generally, the player has to be very free in how he advances a particular hero. Fixed limitations implied by the backstory of a hero are acceptable. Easily surmountable ones, like the need to amass a certain number of common objects, are OK too, but beware of the grind (better occasional grind than constant micro-management, though).
 
 ### Enemies
 
-*Tentative:* Procedurally generated. The letter that denotes an enemy is assigned according to a dominant characteristics. Ideally the one of the main characteristics that is most harmful to the player if he's caught unawares, but unfortunately, this depends on player gear, terrain, etc. Let the text descriptions have some procedurally-generated flavour too, consistent with the properties of the enemy.
+*Tentative:* Procedurally generated. The letter that denotes an enemy is assigned according to a dominant characteristics. Ideally the one of the main characteristics that is most harmful to the player if he's caught unawares, but unfortunately, this depends on equipment, terrain, etc. Let the text descriptions of limbs, bulk, stare, etc. be procedurally generated, too, and  consistent with the properties of the foe, proving hints about what he is capable of. Later, based on the enemy's behavior, the description should be completed with less flavourful and more informative details. It's a burden for the player to take notes and there are no spoilers to refer to, so perhaps even go down to the bare numbers.
+
+### Combat
+
+Melee is fun so there should be lots of melee. The setting and game rules should encourage it or it won't be used, because it puts heroes at greater risk. Possible in-game reasons to use melee: bigger damage against some foes, no reload time needed, limited ammo for ranged weapons, less attracting foes with noise, less risk of explosion, ricochet, decompression, destruction of enemy possessions. (BTW, intentional explosions and ricochets should be possible). Research is needed to see whether and why or why not contemporary urban combat soldiers ever use melee. The same for special forces.
+
+Do all members take part in all battles?
+
+* There will be no separate missions, but a continuous combat, with all levels accessible at once and peace only if the heroes clear some area and fall back. So, if some heroes stay behind guarding something or if they are on separate levels, they will not take part in a particular local battle, but should get equal experience. In this setup, heroes may leave battle and join at any time or leave one battle and join another, if two are being fought at the same time.
 
 ### Squad membership
 
 Are old members always kept forever or can they be sacked or killed by enemies? 
 
-*Tentative:* For the mood and player's attachment to heroes: no sacking and even no dying. Game ends if even one hero dies. Normally, heroes don't die, but get unconscious. If all are unconscious, the game ends, too.
+* *Tentative:* For the mood and player's attachment to heroes: no sacking and even no dying. Game ends if even one hero dies. Normally, heroes don't die, but get unconscious. If all are unconscious, the game ends.
 
-How many members? Constant number or variable? Changing only at game milestones, or at any time? All members take part in all battles? New members hired from a pool or joining rarely on their own accord?  Accepting a new member a no-brainer or can there be disadvantages?
+How many members? Constant number or variable? Changing only at game milestones, or at any time? New members hired from a pool or joining rarely on their own accord?  Accepting a new member a no-brainer or can there be disadvantages?
 
-4--10 members, denoted on map by digits. Too early to answer the detailed questions. Initially, let the squad size be constant throughout the game, but configurable at the start and let's experiment.
+* 4--10 members, denoted on map by digits. Too early to answer the detailed questions. Initially, let the squad size be constant throughout the game, but configurable at the start and let's experiment.
 
 ### Squad movement
-
-### Combat
-
-There should be lots of melee which, given close quarters, is not that unnatural. Melee should usually be much more powerful than distance attacks,  otherwise it won't be used. Bigger damage or faster reload or limited ammo...
 
 ## Technicalities
 
 ### Display
 
-ASCII for now and for the foreseeable future, as in rougelikes. Letters are especially well recognized by the human eye, by design and by training, so tiles are not a substitute for big maps and isometric tiles additionally break the map metaphor. Perhaps, in the distant future, we can have an optional 3D interface, with both first person and free overhead camera, as in UFO: AI, though collision detection and visibility rules will need adjusting.
+ASCII for now and for the foreseeable future, as in rougelikes. Letters are especially well recognized by the human eye, by design and by training, so tiles are not a substitute for big maps and isometric tiles additionally break the map metaphor. Perhaps, in the distant future, we can have an optional 3D interface, with both first person and free overhead camera, as in UFO: AI, though collision detection and visibility rules will need adjusting. It may also seem a bit flat, with only one level visible at once, though obstacles will have different height and characters will be able to climb some of them (as in UnAngband). Hiding behind big obstacles and peeking from behind them can be implemented in ASCII interface by a terrain type that is not passable, can be shot through, but does not block vision.
 
 If needed, multiple windows or subwindows will be available for minimap, backpack, etc. Before that, hotkeys and menu will switch view modes on the main screen.
 
 ### Input
 
-Keypad and alternatively Vi keys for movement. In the future also mouse, with path finding, as in some Angband variants.
+Keypad and alternatively Vi keys for movement. In the future also mouse, with path finding and auto-explore, as in some Angband variants.
 
-Keyboard keys for command shorthands. In the future all commands should also be available from the menu and rare commands and options only from the menu. Not many keys should be used. A universal "apply" command, which performs the default action on an object is worth considering.
+Keyboard keys for command shorthands. In the future all commands should also be available from the menu and rare commands and options only from the menu. Not many keys should be used. A universal "apply" command, which performs the default action on an object, is worth considering.
 
 ### Libraries
 
@@ -60,4 +64,4 @@ Gtk for UI, because it has mouse, menus, fonts and sensible keys encoding. Let's
 
 ConfigFile for configuration and perhaps also items data and some other content. Some data will be probably procedurally rebalanced, just as monster data in UnAngband, so the read/write functionality of ConfigFile is very handy. Any non-binary content, in general, should be stored in separate files in a human-readable way. Ideally, save games and high scores, too. 
 
-For random numbers, let's try some simple dynamic processes, so that if a map section is filled by terrain randomly, it will sometimes look intriguingly fractal-like. Also, it's boring when the size of monster waves, in the long run, matches the bell curve. It's much more fun when there are curious patterns and irregularities and no guarantee they will eventually even out. Instead let the player grow stronger from the extra look/EXP, to compensate for the chaos regularly throwing at him large monster waves in this particular game instance. So, the game has to be partially dynamically self-balancing, which is a nice property for lazy developer, anyway.
+For random numbers, let's try some simple dynamic processes, so that if a map section is filled by terrain randomly, it will sometimes look intriguingly fractal-like. Also, it's boring when the size of monster waves, in the long run, matches the bell curve. It's much more fun when there are curious patterns and irregularities and no guarantee they will eventually even out. Instead let the player grow stronger from the extra look/EXP, to compensate for the chaos regularly throwing at him large monster waves in this particular game instance. So, the game has to be partially dynamically self-balancing, which is a nice property for a lazy developer, anyway.
