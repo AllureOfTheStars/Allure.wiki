@@ -1,4 +1,4 @@
-* Start the game at level 5.  Above only weak, hidden, assassin monsters. Below a real infestation of monsters. The player starts very weak, until he claims the resources on the upper levels. Then he's ready to wake the nasties.
+* *Used and closed:* Start the game at level 5.  Above only weak, hidden, assassin monsters. Below a real infestation of monsters. The player starts very weak, until he claims the resources on the upper levels. Then he's ready to wake the nasties.
 
 * Let there be waves of monsters coming from lower levels to the next upper level at random intervals. Let the waves originate only from levels down to the deepest level where any monster killed by the player. After a wave comes to a level, the monsters mix and the next wave from this level will have monsters of mixed depth. The mixing may be involve monster killing weaklings, mating, forming squads.
 
