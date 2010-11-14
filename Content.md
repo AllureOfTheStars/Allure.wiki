@@ -1,5 +1,7 @@
 ### Preliminaries
 
+No spoiler warnings are provided, since the game is meant to be highly replayable via randomization and procedural content generation. In particular, all numbers that are not readily available through UI or game documentation, are randomized each game and related text content is reassembled accordingly. Still, if you want the first playthrough to be special, don't read on, but let the game serve you the fixed and the randomized content in the proper order and rhythm.
+
 The game has a serious tone, so the depiction of the world should be fairly realistic, but needn't be very detailed. Gameplay over realism, any time. Humor is OK, in the same way it is in serious (English) nonfiction books. Abstract user interface strains the suspension of disbelief quite a lot, so any additional winking to the player or meta-jokes would ruin immersion. The texts should never refer to the 'game' and the 'player', but to the world and to the characters inhabiting it. 
 
 The few heroes the player ever controls are Good Guys, but not perfect. They never disobey the player in the middle of a fight, but are free to have doubts and personal dramas in response to game events. This helps primarily to attach the player to the heroes, but may also slightly influence their advancement throughout the game. Any deep message or moral beyond "it's fun to be good, even if you die a lot" should be subtle, open to interpretations and, ideally, emerging more from the gameplay than the script.
