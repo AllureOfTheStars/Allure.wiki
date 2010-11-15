@@ -1,5 +1,7 @@
 ## Generalities
 
+Here are [[dead ideas]] that did not fit into the game, but may make sense in a mod, variant or another game.
+
 Generally, good guys are to the left, bad guys are to the right. Higher is easier, lower is harder.
 
 ### Genre
