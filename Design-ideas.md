@@ -88,6 +88,8 @@ How many members? Constant number or variable? Changing only at game milestones,
 
 ## Technicalities
 
+The main technical design principle is KISS (Keep It Simple, Stupid). When fleshing out and encoding the game rules, this implies orthogonality: instead of a single attribute with 22 discreet values, have two attributes, 5 values each, 3 of the combinations never used in practice, or even explicitly caught and forbidden. The dozen most often tweaked game rule formulas and constants should be put in a separate file, for easier balancing. It's not possible to put *all* rules in one file, since a quarter of the program code is game rules.
+
 ### Display
 
 ASCII for now and for the foreseeable future, as in rougelikes. Letters are especially well recognized by the human eye, by design and by training, so tiles are not a substitute for big maps and isometric tiles additionally break the map metaphor. Perhaps, in the distant future, we can have an optional 3D interface, with both first person and free overhead camera, as in UFO: AI, though collision detection and visibility rules will need adjusting. It may also seem a bit flat, with only one level visible at once, though obstacles will have different height and characters will be able to climb some of them (as in UnAngband). Hiding behind big obstacles and peeking from behind them can be implemented in ASCII interface by a terrain type that is not passable, can be shot through, but does not block vision.
