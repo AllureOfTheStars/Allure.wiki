@@ -26,7 +26,7 @@ A few friends hang out on a minor Neptune's moon. They have a fair bit of money 
 
 The history of the ship on the net says it was one of the long series of orbit-to-orbit transport ships, 1--2 ships produced a year for 34 years now. The largest ships ever serially manufactured, but then, a lot of ships is still produced ad-hoc, by wiring together cheap modules and primitive cargo hulls welded in space. This particular specimen is 23 years old. Had a serious structural damage in a docking accident after a couple of years.  Bought by a millionaire and refurbished as his private mobile space island (affixing engines to a hollowed asteroid is more stylish, but rolling a big, irregular ship in asteroid rubble of various sizes is much cheaper and results in a faster unit). The ship is reported to have burned down in the Neptune atmosphere due to a navigation error 8 years ago. Only the millionaire and one crew person were on board, watching the gigantic storms on the Blue Plane. Both escaped in a space shuttle, had trouble transmitting an S.O.S, but were finally picked up. The millionaire returned to Earth and never ventured into space again, which is quite understandable after what he's gone through.
 
-TODO: right now the "up" and "down" assumes the ship accelerates at 1g. When it decelerates, the other half of the journey, floors and ceilings are swapped. Research a different model and then redo the text. Preferably with a rotating disc, where all levels are toroidal, easier levels bigger and outside, harder smaller and towards the center. Wrapped, long levels sound cool. Cargo hulls would be at the very center, where gravity is low and/or outside the main disc. Or perhaps engines would be at the center and extending towards the stern and the cargo bay at the bow. Research how fighting is affected by low gravity. Think about the hollowed out asteroid model --- would it be rather spinning or parked in orbit of planets at the right distance or accelerating at 1g towards another attraction? What when it stays long in a moon's orbit, which gives too little gravity? Isn't accelerating so much, for so long too costly?
+TODO: right now the "up" and "down" assumes the ship accelerates at 1g. When it decelerates, the other half of the journey, floors and ceilings are swapped. Research a different model and then redo the text. Preferably with a rotating disc, where all levels are toroidal, easier levels bigger and outside, harder smaller and towards the center. Wrapped, long levels sound cool, though they make impossible the simple "bad guys come from the right" mode of tower defense. Cargo hulls would be at the very center, where gravity is low and/or outside the main disc. Or perhaps engines would be at the center and extending towards the stern and the cargo bay at the bow. Research how fighting is affected by low gravity. Think about the hollowed out asteroid model --- would it be rather spinning or parked in orbit of planets at the right distance or accelerating at 1g towards another attraction? What when it stays long in a moon's orbit, which gives too little gravity? Isn't accelerating so much, for so long too costly?
 
 The agent selling the ship emails that he does not know any more of the ship's history, except that the most recent owner had a rundown with a meteor swarm, damaging and depressurizing all ship decks from the sixth downward. There might have been some leaks of noxious cargo, too. Levels 1--5 are fine, but all entrances to level 6 are welded shut. Fortunately, airlocks and the navigation consoles are on deck 5 and most life support are among small cargo bays on levels 1--4, so the ship is immediately operational, though with dramatically restricted capacity and little redundancy of basic subsystems. The ship's papers got missing, so it's legally a wreck to be hauled to a scrapyard. The closest shipyards capable of fixing the damage are on Uranus' moons and should do it fairly cheaply, if not fast. But it's long and risky trek, nobody can legally be hired to work on such a damaged ship (and unregistered to boot). Only owners can take such a risk and the current owner is not so inclined, hence the low price. Even the closest wreck yard is on Uranus' orbit. TODO: how long does it take to reach Uranus?
 
@@ -57,6 +57,24 @@ In time the crew recovers and learns to use alien weapons. In time they get cont
 ## Gameplay
 
 ### Game milestones
+
+Most milestones should be about new weapons available. The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Current draft milestones:
+
+* first 5 levels, fists and clubs, weak assassin monsters that usually don't get the second hit; can kill only if 2 or 3 get hit the same hero
+
+* the next milestone is, exceptionally, without a hard fight and amounts to breaking through to level 6 using a welding equipment found on level 1; not sure what to put there, perhaps crew cabins, a kitchen with some knives. bathrooms
+
+* greenery, with forks, hatchets, mowing equipment; densely overgrown with plants, animal-like aliens may prefer that area
+
+* construction area (which means the area was either being refurbished or things were constructed there and moved to the other areas) with electric drills, pneumatic rivet setters and nail shooters, lots of rubble and empty spaces
+
+* an area/time window with personal weapons, such as pistols, shotguns; hunting weapons?
+
+* an area/time window with army weapons up to small grenades, without RPG or rocket launchers
+
+* an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble
+
+* the endgame area, large mostly empty cargo bay for the final battle (in zero gravity? with some outside human help?)
 
 ### Heroes
 
