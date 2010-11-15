@@ -110,6 +110,8 @@ How many members? Constant number or variable? Changing only at game milestones,
 
 ### Squad movement
 
+Turn based, of course. But more like in roguelikes than in squad combat games. Ideally, for simplicity, almost everything would take 1 turn, though perhaps some things would cause more fatigue. The current idea is that in each turn only one hero moves and something between only one foe and (number_of_awake_foes/maximum_allowed_number_of_heroes) enemies at once. A single hero would be able to have a few moves, while the others recover their balance after their share of frantic moves, spot targets and catch breath behind some cover. If needed, the heroes can be ordered to make only 1 move each, in turn, but the rules should make it rarely advantageous. The passive heroes still spot things in a circular FOV.
+
 ## Technicalities
 
 The main technical design principle is KISS (Keep It Simple, Stupid). When fleshing out and encoding the game rules, this implies orthogonality: instead of a single attribute with 22 discreet values, have two attributes, 5 values each, 3 of the combinations never used in practice, or even explicitly caught and forbidden. The dozen most often tweaked game rule formulas and constants should be put in a separate file, for easier balancing. It's not possible to put *all* rules in one file, since a quarter of the program code is game rules.
@@ -123,6 +125,8 @@ If needed, multiple windows or subwindows will be available for minimap, backpac
 ### Input
 
 Keypad and alternatively Vi keys for movement. In the future also mouse, with path finding and auto-explore, as in some Angband variants.
+
+The Tab key cycles between heroes. The top row number keys might choose them, too, but on some systems and with some libraries they are identical to the keypad keys with NumLock, which makes it problematic.
 
 Keyboard keys for command shorthands. In the future all commands should also be available from the menu and rare commands and options only from the menu. Not many keys should be used. A universal "apply" command, which performs the default action on an object, is worth considering.
 
