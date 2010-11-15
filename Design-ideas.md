@@ -58,7 +58,9 @@ In time the crew recovers and learns to use alien weapons. In time they get cont
 
 ### Game milestones
 
-Most milestones should be about new weapons available. The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Current draft milestones:
+Most milestones should be about new weapons available. The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Each milestone will consist of conquering new, unknown terrain, fortifying it and then fighting back much stronger, counterattacking  alien forces on known terrain, sometimes falling back steadily to upper, fortified levels. 
+
+Current draft milestones:
 
 * first 5 levels, fists and clubs, weak assassin monsters that usually don't get the second hit; can kill only if 2 or 3 get hit the same hero
 
@@ -72,7 +74,9 @@ Most milestones should be about new weapons available. The plot should support t
 
 * an area/time window with army weapons up to small grenades, without RPG or rocket launchers
 
-* an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble
+* an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble; make 3 such areas, first mostly melee weapons and close quarters levels, then mostly various strange weapons and strange rooms, at last mostly ranged weapons and quite open levels --- it's just aliens choosing weapons according to the terrain
+
+* a very tough alien area with varied terrain, where heroes at last can and at last want to smash whole level sections to pieces, very strong alien counterattacks, which push heroes back almost to the start of the ship, most of the ship gets smashed to pieces in the process, but the newly acquired potent ranged weapons work OK in open areas
 
 * the endgame area, large mostly empty cargo bay for the final battle (in zero gravity? with some outside human help?)
 
