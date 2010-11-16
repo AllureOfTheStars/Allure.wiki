@@ -55,3 +55,7 @@ How many members? Constant number or variable? Changing only at game milestones,
 ### Squad movement
 
 Turn based, of course. But more like in roguelikes than in squad combat games. Ideally, for simplicity, almost everything would take 1 turn, though perhaps some things would cause more fatigue. The current idea is that in each turn only one hero moves and something between only one foe and (number_of_awake_foes/maximum_allowed_number_of_heroes) enemies at once. A single hero would be able to have a few moves, while the others recover their balance after their share of frantic moves, spot targets and catch breath behind some cover. If needed, the heroes can be ordered to make only 1 move each, in turn, but the rules should make it rarely advantageous. The passive heroes still spot things in a circular FOV.
+
+### Visibility and shooting
+
+The Field of View algorithm has to be fully symmetric. Firing and throwing will use analogous definition of accessibility as the Line of Sight implied by FOV, so if you can see it, it can see you and you can shoot it. Unless any better symmetric algorithm can be devised (unlikely), the following FOV will be used: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_field_of_view]] and the following LOS: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_lines]].
