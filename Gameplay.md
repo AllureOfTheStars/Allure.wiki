@@ -1,4 +1,3 @@
-
 ### Game milestones
 
 Most milestones should be about new weapons available. The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Each milestone will consist of conquering new, unknown terrain, fortifying it and then fighting back much stronger, counterattacking  alien forces on known terrain, sometimes falling back steadily to upper, fortified levels. 
@@ -26,6 +25,8 @@ Current draft milestones:
 ### Heroes
 
 They advance somehow. No learn-by doing, as this encourages micro-management. Experience/skill points/whatever divided equally between all members, regardless if they've killed any enemy or done anything, or we get another source of micro-management temptation. Generally, the player has to be very free in how he advances a particular hero. Fixed limitations implied by the backstory of a hero are acceptable. Easily surmountable ones, like the need to amass a certain number of common objects, are OK too, but beware of the grind (better occasional grind than constant micro-management, though).
+
+It may be an interesting challenge to only advance heroes abilities when they have enough XP *and* enter a training room for a particular ability (which must be built first) and spend enough time there. When a combat breaks out, there is choice whether to break the training, loosing all invested town. Good defenses are even more important, to slow down invaders until all training squad members are ready to fight.
 
 ### Enemies
 
