@@ -30,7 +30,9 @@ It may be an interesting challenge to only advance heroes abilities when they ha
 
 ### Enemies
 
-*Tentative:* Procedurally generated. The letter that denotes an enemy is assigned according to a dominant characteristics. Ideally the one of the main characteristics that is most harmful to the player if he's caught unawares, but unfortunately, this depends on equipment, terrain, etc. Let the text descriptions of limbs, bulk, stare, etc. be procedurally generated, too, and  consistent with the properties of the foe, proving hints about what he is capable of. Later, based on the enemy's behavior, the description should be completed with less flavourful and more informative details. It's a burden for the player to take notes and there are no spoilers to refer to, so perhaps even go down to the bare numbers.
+*Tentative:* Procedurally generated. The letter that denotes an enemy is assigned according to a dominant characteristics. Ideally the one of the main characteristics that is most harmful to the player if he's caught unawares, but unfortunately, this depends on equipment, terrain, etc. The color may describe the attack form and the general danger level among aliens with the same letter. Let the text descriptions of limbs, bulk, stare, etc. be procedurally generated, too, and  consistent with the properties of the foe, proving hints about what he is capable of. Later, based on the enemy's behavior, the description should be completed with less flavourful and more informative details. It's a burden for the player to take notes and there are no spoilers to refer to, so perhaps even go down to the bare numbers. 
+
+To justify the the variety of aliens, let's allow alien cyborgs and alien robots. Of course different carried weapons also provide variety, but won't be visible on the map, so intelligent aliens should be marked with alarming color for the player to inspect carried weapon of any such single foe.
 
 ### Combat
 
