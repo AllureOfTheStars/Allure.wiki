@@ -1,10 +1,10 @@
 ### Game milestones
 
-Most milestones should be about new weapons available. The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Each milestone will consist of conquering new, unknown terrain, fortifying it and then fighting back much stronger, counterattacking  alien forces on known terrain, sometimes falling back steadily to upper, fortified levels. 
+Most milestones should be about new weapons available (and armor, etc.). The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Each milestone will consist of conquering new, unknown terrain, fortifying it and then fighting back much stronger, counterattacking  alien forces on known terrain, sometimes falling back steadily to upper, fortified levels. 
 
 Current draft milestones:
 
-* first 5 levels, fists and clubs, weak assassin monsters that usually don't get the second hit; can kill only if 2 or 3 get hit the same hero
+* first 5 levels, fists and clubs, assassin monsters (low HP, high damage) that die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they don't wake up spontaneously, so it's easy to avoid serious danger
 
 * the next milestone is, exceptionally, without a hard fight and amounts to breaking through to level 6 using a welding equipment found on level 1; not sure what to put there, perhaps crew cabins, a kitchen with some knives. bathrooms
 
