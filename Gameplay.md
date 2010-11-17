@@ -61,3 +61,7 @@ Turn based, of course. But more like in roguelikes than in squad combat games. I
 ### Visibility and shooting
 
 The Field of View algorithm has to be fully symmetric. Firing and throwing will use analogous definition of accessibility as the Line of Sight implied by FOV, so if you can see it, it can see you and you can shoot it. Unless any better symmetric algorithm can be devised (unlikely), the following FOV will be used: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_field_of_view]] (or this with extreme permissiveness: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Precise_Permissive_Field_of_View]] or this [[http://roguebasin.roguelikedevelopment.org/index.php?title=Mutual_Visibility_Field_Of_View]]) and the following LOS: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_lines]].  PERMISSIVE 8 algorithm seems 
+
+### Items
+
+Every item can be decomposed into part, some of which may be broken in the process. Some items can be composed, e.g. a torch, a tape and a hat. Some early weapons will be built in this way, e.g. a wooden stick and nails. Later, one can attach sights to a rifle, extra protection to an armor, etc. No cooking modeled this way, though. :)
