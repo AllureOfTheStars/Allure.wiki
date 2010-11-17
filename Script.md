@@ -10,6 +10,16 @@ Lots of today's technology is still in use, with different brands, slight usabil
 
 Ideas are welcome about the political ramification of Solar System colonization. Are colonies owned by corporations? States? Either? No ownership of whole colonies, which are administrated by United Nations or professional administrators hired by all owners of colony properties? What about jurisdiction? Police? Prolonged compulsory schooling for employee children (welfare states, remember)?
 
+### Alien backstory
+
+TODO: what is their long term goal? Short term strategy?
+
+They are hostile and they are hiding. They have captured a ship some years ago, the previous human crew sealed decks 1--5 and tried to destroy the ship, escaping at the last moment, but the aliens got control of the ship's engines directly and steered it clear of trouble at the latest moment. Then for some years they went in the ship after their business, probably scouting and establishing bases on asteroids. It helped that the ship looks like an asteroid itself and when it changes course, it's not alarming, because asteroids with affixed engines are in fashion.
+
+For this to be believable, a place with lots of asteroids have to be chosen. Either the Asteroid Belt or one of the distant belts or even one of the gas giant rings. Further is better for them, because it's harder to track them down from Earth and many other planters. The main Asteroid Belt is quite crowded these times. TODO: Research is the Kuiper Belt is dense enough for easy hiding, mining and establishing bases. TODO: move the story somewhere close to the chosen asteroid field.
+
+Probably, the ship got spotted at some point and the aliens got silent to pretend the ship is abandoned. Fortunately for them, they got spotted not by authorities, but by somebody else (TODO), who smelled rat and decided to sell the ship ASAP. When the aliens decide it's safe to take back the ship, they steer again towards their asteroids. If they get there and hide among them, nobody will find the ship again and the heroes will die of starvation, at best.
+
 ### Heroes' backstory
 
 All this subsection is *tentative*. Moreover, this is not yet the game's content, but a design draft, so it does no strive to be a good prose and in particular, it's not condensed.
