@@ -14,4 +14,4 @@
 
 * Back to bouncing: when a potion explodes, it releases gasses, which deals damage starting in the same turn and last a number of turns specific to the kind of damage and spreads during these turns, bouncing, as described above. For example, if the potion is a flask of nitroglycerin, the gas is mostly air, it last only one turn and the damage is physical and huge. If the glass is vial of poison, the gas is poisonous, it lasts for a few turns and deals some damage every turn, of poison type (which may poison monsters for a much longer time, depending on the damage value and monster Resistances).
 
-* Have a private zoo gone wrong on the spaceship with escaped, aggressive animals (the non-aggressive were eaten by the aggressive by that time).
+* Have a private zoo gone wrong on the spaceship at a part level 1, with escaped, aggressive animals (the non-aggressive were eaten by the aggressive by that time) all over levels 1 and 2. Let there also be more animals in the greenery area (level twice the height, or thrice). Make animals below level 2 more and more deformed and use animal as well as robot parts for some aliens.
