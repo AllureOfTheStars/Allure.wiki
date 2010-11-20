@@ -1,4 +1,4 @@
-The game will be at the same time a dungeon crawler, squad combat game and tower defense. Inspiring free examples of the first two genres are [[UnAngband|http://unangband.blogspot.com]] and [[UFO: AI|http://ufoai.ninex.info]], both of which the maintainer of this wiki co-developed. No tower defense game was a direct inspiration, but the tower defense mode of [[Dwarf Fortress|http://www.bay12games.com/dwarves]] has both dungeons and tactical combat, joined in a one of a kind game, far away from dungeon crawlers and squad combat games.
+The game will be at the same time a dungeon crawler, squad combat game and tower defense. Inspiring free examples of the first two genres are [[UnAngband|http://unangband.blogspot.com]] and [[UFO: AI|http://ufoai.ninex.info]], both of which the maintainer of this wiki co-developed. No tower defense game was a direct inspiration, but the town defense in [[The Horde|http://en.wikipedia.org/wiki/The_Horde_(video_game)]] comes to mind, as well as the fortress defense mode of [[Dwarf Fortress|http://www.bay12games.com/dwarves]], which has both dungeons and tactical combat, joined in a one of a kind game.
 
 The drafts and ideas:
 
