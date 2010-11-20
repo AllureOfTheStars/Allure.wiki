@@ -1,0 +1,18 @@
+*  v. 0 LambdaHack *done*
+ 
+    * v. 0.1 symmetric FOV
+    * v. 0.2 squad combat
+    * v. 0.3 toroidal levels of the right size, diminishing as you *ascend*,  to win,  bump into a console on level 10
+    * v. 0.4 ranged combat, ammo, changing level curvature limits range, level 7 of double height
+    * v. 0.5 monsters compatible with plot
+    * v. 0.6 items compatible with plot
+    * v. 0.7 themed level sections, a few basic themes compatible with plot
+    * v. 0.8 ....
+
+* v. 1 squad combat with enough content for 40 levels, mildly balanced
+
+* v. 2 squad combat and building defenses, balanced, no friendly AI, no trade, weapons still found in caches
+
+* v. 3 all gameplay, including trade and big battles with friendly AI, linear script, one winning condition
+
+* v. 4 and beyond: more plot, more content, more branching, more winning conditions
