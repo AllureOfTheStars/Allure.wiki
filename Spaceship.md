@@ -1,6 +1,6 @@
 ### Publicly available ship records
 
-It is one of the long series of luxurious orbit-to-orbit cruise liners, significant cargo capacity that enables long space journeys or extra profit from trade. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity, engines in the axle protruding from one plane, cargo bay acting as meteor shield covering the other. These are the largest passenger ships ever serially manufactured and the third largest including transport ships, but then, a lot of ships is still produced ad-hoc, by wiring together cheap modules and primitive cargo hulls welded in space. This particular specimen is 23 years old. Had a serious structural damage in a docking accident after a couple of years of space travel.  Bought by a millionaire and refurbished as his private mobile space island (affixing engines to a hollowed asteroid is more stylish, but rolling a big ship in asteroid rubble of various sizes is much cheaper and results in a faster unit). The ship is reported to have burned down in the Neptune atmosphere due to a navigation error 8 years ago. Only the millionaire and the ship\s captain were on board, watching the gigantic storms on the Blue Planet. Both escaped in a space shuttle, had trouble transmitting an S.O.S, but were finally picked up. The millionaire returned to Earth and never ventured into space again, which is quite understandable after what he's gone through.
+Allure of the Space (named after a gigantic cruise ship of the early 21st century) is one of the long series of luxurious orbit-to-orbit cruise liners with significant cargo capacity that enables long space journeys or extra profit from trade. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity, engines in the axle protruding from one plane, cargo bay acting as meteor shield covering the other. These are the largest passenger ships ever serially manufactured and the third largest including transport ships, but then, a lot of bigger ships is still produced ad-hoc, by wiring together cheap modules and primitive cargo hulls welded in space. This particular specimen is 23 years old and it was produced in a year and a half for long cruises to gas giants.. Had a serious structural damage in a docking accident on Jupiter's orbit after a couple of years of service. Bought by a millionaire and refurbished as his private mobile space island (affixing engines to a hollowed asteroid is more stylish, but rolling a big ship in asteroid rubble of various sizes is much cheaper and results in a faster unit). The ship is reported to have burned down in the Neptune atmosphere due to a navigation error 8 years ago. Only the millionaire and the ship\s captain were on board, watching the gigantic storms on the Blue Planet. Both escaped in a space shuttle, had trouble transmitting an S.O.S, but were finally picked up. The millionaire returned to Earth and never ventured into space again, which is quite understandable after what he's gone through.
 
 ### The real story
 
@@ -9,8 +9,6 @@ TODO: Was there any shady motive in the millionaire's purchase of the ship? How 
 See the alien backstory for what happened to the ship between they took control and had to temporarily relinquish control again to avoid detection.
 
 ### Technology
-
-TODO: name of the spaceship
 
 TODO: airlocks are tricky on a rotating ship, where are the entraces? How to board it?
 
@@ -21,3 +19,5 @@ TODO: screen size: The game window, at 16:9 aspect ratio, would show the whole s
 TODO: Perhaps engines would be at the center and extending towards the stern and the cargo bay at the bow. Think about the hollowed out asteroid model --- with a meteor shield at the front and a cargo bay and the engines and fuel at the back, is the ship round enough to looks like an asteroid? How will the Coriolis effect affect aiming and shooting? Calculate the more and more limited FOV towards the centre of the ship stemming from the curvature. Probably even carbines don't use their full effective range, forget about sniper rilfes. This is great.
 
 ### Layout
+
+Allure of the Space has 40 decks.
