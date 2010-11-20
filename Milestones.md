@@ -13,6 +13,10 @@
 
 * v. 2 squad combat and building defenses, balanced, no friendly AI, no trade, weapons still found in caches
 
-* v. 3 all gameplay, including trade and big battles with friendly AI, linear script, one winning condition
+* v. 3 big battles with friendly AI, linear plot introducing friendlies, one winning condition
 
-* v. 4 and beyond: more plot, more content, more branching, more winning conditions
+* v. 4 fixed route through the Solar System, trade and peaceful ship upgrades
+
+* v. 5 all gameplay, including free space travel, slightly nonlinear plot
+
+* v. 6 and beyond: more plot, more content, more branching, more winning conditions, possibly spaceship battles
