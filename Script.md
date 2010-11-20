@@ -36,9 +36,9 @@ The friends circle the ship a few times in a shuttle. No visible structural dama
 
 This subsection is extremely *tentative* and oversimplified.
 
-Here is the [[failed plot 1]]. It incorporates Elite-like space trade, crime, politics and space piracy. 
+Here is the [[failed plot 1]]. It incorporates Elite-like space trade, crime, politics and space piracy. It also has elements of "there are nasty aliens in my barn, but nobody would believe me'. The current plot is more like the kidnapped express train movies, where passengers turn heroes. Only, there is no timeout. If we stick to this plot, perhaps the heroes should be passengers on a particularly cheap space trip and the captain and his deck mechanic are slain or escapes in the only shuttle. Perhaps there can be other passengers on the ship, which just wait for rescue.
 
-The current plot is much simpler: everything takes place between leaving the Neptune's moon and retaking control of the whole ship or dying. The only motive is survival; the riches of this world are worthless. The ship flees fast into open space, so external interventions are sparse, fixed, one-way only and with the same outcome in every game. No big, difficult decisions for the heroes nor for the player; the script is quite linear. OTOH, lots of small decisions, linked by an evolving survival strategy. The game may grow grander when there are more skilled contributors.
+In the current plot everything takes place between leaving the Neptune's moon and retaking control of the whole ship or dying. The only motive is survival; the riches of this world are worthless. The ship flees fast into open space, so external interventions are sparse, fixed, one-way only and with the same outcome in every game. No big, difficult decisions for the heroes nor for the player; the script is quite linear. OTOH, lots of small decisions, linked by an evolving survival strategy. The game may grow grander when there are more skilled contributors.
 
 TODO: it's become rather messy now and not up to date with recent changes (cruise ship, deck 2); review, make decisions and rewrite.
 
