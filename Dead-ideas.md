@@ -1,6 +1,6 @@
 Dead ideas, that did not fit into the game, but may make sense in a mod, variant or another game, are moved here from other pages, as soon as their death is diagnosed.
 
-* Here is the [[failed plot 1]]. It incorporates Elite-like space trade, crime, politics and space piracy.
+* Here is the [[failed plot 1]]. It incorporates Elite-like space trade, crime, politics and space piracy. Perhaps we could pull it off if the initial monsters were just animals, then warped animals, then robots and cyborg animals. By the time the first real aliens pop out, the heroes would slaughter so many beasts and break so many (unjust) laws and earn so much sweet money that they wouldn't be in such a shock and wouldn't flee the ship nor alarm authorities just because they've killed an alien and were chased by another.
 
 * "Right now the "up" and "down" assumes the ship accelerates at 1g. When it decelerates, the other half of the journey, the ship first flips around, with engines to the front, so hat floors and ceilings are not swapped." Artificial gravity via 1g acceleration is far future: it'd take a dozen or two dozen days to cross the whole Solar System, which provides a too short time window for the game. Also, too fast the smallest specks of space dust start blowing gaping wholes in the ship.
 
