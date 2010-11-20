@@ -1,6 +1,6 @@
 ### Preliminaries
 
-No spoiler warnings are provided, since the game is meant to be highly replayable via randomization and procedural content generation. In particular, all numbers that are not readily available through UI or game documentation, are randomized each game and related text content is reassembled accordingly. Still, if you want the first playthrough to be special, don't read on, but let the game serve you the fixed and the randomized content in the proper order and rhythm.
+The game is meant to be highly replayable via randomization and procedural content generation. Spoiler warnings are needed, however, because the plot and the setting are not procedurally generated. Even after the first play-through not all mysteries are solved and different choices lead to different endings, with their unique endgames and complementary or partially contradictory explanations. However, spoilers are never needed for gameplay. In particular, all numbers that are not readily available through UI or game documentation, are randomized each game and related text content is reassembled accordingly.
 
 The game has a serious tone, so the depiction of the world should be fairly realistic, but needn't be very detailed. Gameplay over realism, any time. Humor is OK, in the same way it is in serious (English) nonfiction books. Abstract user interface strains the suspension of disbelief quite a lot, so any additional winking to the player or meta-jokes would ruin immersion. The texts should never refer to the 'game' and the 'player', but to the world and to the characters inhabiting it. 
 
@@ -12,7 +12,7 @@ The primary gameplay qualities influencing the world building are originality, d
 
 Since the material of this section is the most likely to get published together with the game, I repeat here the legal notice from the main wiki page: *The game will be released under GNU AGPL. Please contribute to this wiki only if you irrevocably agree to release your contributions under the GNU AGPL license. If you don't agree, please use the Issues interface instead.*
 
-### Categories of content
+###  Open content
 
 * [[general setting]]
 
@@ -24,7 +24,17 @@ Since the material of this section is the most likely to get published together 
 
 * [[room descriptions]]
 
+* [[open Allure of the Space data]]
+
+* [[open Allure of the Space history]]
+
 * [[our backstories]]
+
+### Spoiling content
+
+* [[spoiling Allure of the Space data]]
+
+* [[spoiling Allure of the Space history]]
 
 * [[neutral backstories]]
 
