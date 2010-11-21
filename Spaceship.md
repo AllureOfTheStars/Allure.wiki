@@ -20,4 +20,38 @@ TODO: Perhaps engines would be at the center and extending towards the stern and
 
 ### Layout
 
-Allure of the Space has 40 decks.
+Allure of the Space has 40 decks divided thematically into areas, each a few levels deep. The precise extent of areas is slightly randomized and some areas may even overlap a bit, but the general order is fixed. Each level is divided into sectors, between 90 and 180 meters long, with fuzzy borders.
+
+The lifts are dead and the lift shafts are inaccessible. There is only one set of aligned stairs from level 1 to level 40, starting close to the airlock on level 1. Some other levels are connected by ad hoc stairs. For simplicity, the stairs can't be obstructed or destroyed, so to block or unblick them, doors and walls around have to be broken through/closed/built.
+
+A tentative draft of areas:
+
+* Level 1 contains airlock and nearby stairs to level 2. The level is a buffer against meteor hits, so there are human cabins and lots of strong doors; the ones around the airlock area closed and stuck, so most of level 1 will be explored after visiting level 2.
+    * Sectors:  water recycling basins, with plants and water-liking animals, water filters, some chemistry stuff;  life support machinery rooms (for simplicity, breaking these does not disrupt life support, but it should), various supplies storage rooms
+    * Weapons: fists and clubs.
+    * Enemies: animals, most of the assassin type (low HP, high damage, attack from hiding). Most die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they can't open doors, so it's easy to avoid serious danger.
+
+* Level 2: navigation panels and lots of open space with other equipment for running the ship, captain's and owner's apartments, officer's studios, a common kitchen with no cutlery and an eating room, gym, medical bay.
+    * Weapons: fists and clubs.
+    * Enemies: animals, as on level 1, but much less, only in remote and closed rooms. One or two mildly deranged unarmed domestic robots.
+
+* Levels 3--5: passenger cabins and apartments of various sizes, small restaurants, open lounges around lifts. Exceptionally, this area can be entered without a hard fight, using just the welding equipment found on level 1 and the counterattack wave is very weak.
+    * Weapons: knives and other implements from the restaurants, TODO: more?
+    * Enemies: less, but much stronger animals. Some reprogrammed human robots, some with weak weapons. 
+
+TODO: redo the rest
+
+* greenery, only one level, but thrice the height with forks, hatchets, mowing equipment; densely overgrown with plants, strong animals, a bit of deformed animals and animal-robot unarmed hybrids
+
+* construction area (which means the area was either being refurbished or things were constructed there and moved to the other areas) with electric drills, pneumatic rivet setters and nail shooters, lots of rubble and empty spaces
+
+* an area/time window with personal weapons, such as pistols, shotguns; hunting weapons?
+
+* an area/time window with army weapons up to small grenades, without RPG or rocket launchers
+
+* an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble; make 3 such areas, first mostly melee weapons and close quarters levels, then mostly various strange weapons and strange rooms, at last mostly ranged weapons and quite open levels --- it's just aliens choosing weapons according to the terrain
+
+* a very tough alien area with varied terrain, where heroes at last can and at last want to smash whole level sections to pieces, very strong alien counterattacks, which push heroes back almost to the start of the ship, most of the ship gets smashed to pieces in the process, but the newly acquired potent ranged weapons work OK in open areas
+
+* the endgame area, large mostly empty cargo bay for the final battle (in zero gravity? with some outside human help?)
+
