@@ -1,32 +1,16 @@
 ### Game milestones
 
-Most milestones should be about new weapons available (and armor, etc.). The plot should support that and add flavour, but in the worst case, the ship may be divided into areas like greenery, then area under construction, then millionaire's arsenal, with tough fights to enter a new area and naturally occurring new weapons. Probably somehow randomized, but the general order fixed. Each milestone will consist of conquering new, unknown terrain, fortifying it and then fighting back much stronger, counterattacking  alien forces on known terrain, sometimes falling back steadily to upper, fortified levels. 
-
-Current draft milestones:
-
-* first 5 levels, fists and clubs, assassin monsters (low HP, high damage) that die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they don't wake up spontaneously, so it's easy to avoid serious danger
-
-* the next milestone is, exceptionally, without a hard fight and amounts to breaking through to level 6 using a welding equipment found on level 1; not sure what to put there, perhaps crew cabins, a kitchen with some knives. bathrooms
-
-* greenery, with forks, hatchets, mowing equipment; densely overgrown with plants, animal-like aliens may prefer that area
-
-* construction area (which means the area was either being refurbished or things were constructed there and moved to the other areas) with electric drills, pneumatic rivet setters and nail shooters, lots of rubble and empty spaces
-
-* an area/time window with personal weapons, such as pistols, shotguns; hunting weapons?
-
-* an area/time window with army weapons up to small grenades, without RPG or rocket launchers
-
-* an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble; make 3 such areas, first mostly melee weapons and close quarters levels, then mostly various strange weapons and strange rooms, at last mostly ranged weapons and quite open levels --- it's just aliens choosing weapons according to the terrain
-
-* a very tough alien area with varied terrain, where heroes at last can and at last want to smash whole level sections to pieces, very strong alien counterattacks, which push heroes back almost to the start of the ship, most of the ship gets smashed to pieces in the process, but the newly acquired potent ranged weapons work OK in open areas
-
-* the endgame area, large mostly empty cargo bay for the final battle (in zero gravity? with some outside human help?)
+Most milestones should be about new weapons available (and armor, etc.). The plot should support that and add flavour, e.g. with arriving armed external actors or with shopping for weapons on newly visited planetary orbit. In the worst case and in the early stages of development, the new weapons will lay on the floors and some may be carried by aliens, according to the depth and area of the ship, like greenery, area under construction, millionaire's arsenal, etc. See the [[spaceship]] page for details. Entering the new areas, with the new weapons, will require exploring, tough fights, then fortifying the terrain and then fighting back much stronger, counterattacking  alien forces on the known terrain, sometimes falling back steadily to earlier, fortified levels. 
 
 ### Heroes
 
-They advance somehow. No learn-by doing, as this encourages micro-management. Experience/skill points/whatever divided equally between all members, regardless if they've killed any enemy or done anything, or we get another source of micro-management temptation. Generally, the player has to be very free in how he advances a particular hero. Fixed limitations implied by the backstory of a hero are acceptable. Easily surmountable ones, like the need to amass a certain number of common objects, are OK too, but beware of the grind (better occasional grind than constant micro-management, though).
+Skills, no classes. Either initially nonzero skills or initial stats that influence the decision who becomes what. Stats, if any, increase very rarely --- no way to have all stats equal on all heroes by the endgame. Not specializing with skills should be disadvantageous, so the skill costs should grow exponentially. XP per level, if we go that way, can be exponential, with fixed number of skill points per level.
 
-It may be an interesting challenge to only advance heroes abilities when they have enough XP *and* enter a training room for a particular ability (which must be built first) and spend enough time there. When a combat breaks out, there is choice whether to break the training, loosing all invested town. Good defenses are even more important, to slow down invaders until all training squad members are ready to fight.
+No learn-by doing, as this encourages micro-management. Experience or directly skill points divided equally between all members, regardless if they've killed any enemy or done anything, or we get another source of micro-management temptation. Generally, the player has to be very free in how he advances a particular hero. Fixed limitations implied by the backstory of a hero are acceptable (and reflected in stats). Easily surmountable ones, like the need to amass a certain number of common objects, are OK too, but beware of the grind (better occasional grind than constant micro-management, though).
+
+To spend skill points, a hero must enter a training room devoted to a particular ability (which must be built first) and spend enough time there. When a combat breaks out, there is choice whether to break the training, loosing all invested time. Good defenses are even more important then, to slow down invaders until all training squad members are ready to fight.
+
+TODO: look at the skill system and melee skills of [[TOME 4|http://wiki.te4.org/tome4:charhints]]
 
 ### Enemies
 
