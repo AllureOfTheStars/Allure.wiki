@@ -20,9 +20,9 @@ TODO: Perhaps engines would be at the center and extending towards the stern and
 
 ### Layout
 
-Allure of the Space has 40 decks divided thematically into areas, each a few levels deep. The precise extent of areas is slightly randomized and some areas may even overlap a bit, but the general order is fixed. Each level is divided into sectors, between 90 and 180 meters long, with fuzzy borders.
+Allure of the Space has 40 decks divided thematically into areas, each a few levels deep. The precise extent of areas is slightly randomized and some areas may even overlap a bit after the greenery, but the general order is fixed. Each level is divided into sectors, between 90 and 180 meters long, with fuzzy borders.
 
-The lifts are dead and the lift shafts are inaccessible. There is only one set of aligned stairs from level 1 to level 40, starting close to the airlock on level 1. Some other levels are connected by ad hoc stairs. For simplicity, the stairs can't be obstructed or destroyed, so to block or unblick them, doors and walls around have to be broken through/closed/built.
+The lifts are dead and the lift shafts are inaccessible. There is only one set of aligned stairs from level 1 to level 40, starting close to the airlock on level 1. For security, even decks have the stairs aligned in one position and odd decks in a nearby position, so that closing doors is always enough to separate decks. Some other levels are connected by ad hoc stairs, too, with their respective walls and doors for security. For simplicity, the stairs can't be obstructed or destroyed, so to block or unblock them, doors and walls around have to be broken through/closed/built.
 
 A tentative draft of areas:
 
@@ -31,17 +31,19 @@ A tentative draft of areas:
     * Weapons: fists and clubs.
     * Enemies: animals, most of the assassin type (low HP, high damage, attack from hiding). Most die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they can't open doors, so it's easy to avoid serious danger.
 
-* Level 2: navigation panels and lots of open space with other equipment for running the ship, captain's and owner's apartments, officer's studios, a common kitchen with no cutlery and an eating room, gym, medical bay.
+* Level 2 with navigation panels is where the space crew officers hang on
+    * Sectors: navigation area with lots of open space and various other equipment for running the ship, captain's and owner's apartments, officer's studios, a common kitchen with no cutlery and an eating room, gym, medical bay.
     * Weapons: fists and clubs.
     * Enemies: animals, as on level 1, but much less, only in remote and closed rooms. One or two mildly deranged unarmed domestic robots.
 
-* Levels 3--5: passenger cabins and apartments of various sizes, small restaurants, open lounges around lifts. Exceptionally, this area can be entered without a hard fight, using just the welding equipment found on level 1 and the counterattack wave is very weak.
+* Levels 3--4.5: passenger area (the fraction means its randomly 3--4 or 3--5)
+    * Sectors:  cabins and apartments of various sizes, small restaurants, open lounges around lifts. Exceptionally, this area can be entered without a hard fight, using just the welding equipment found on level 1 and the counterattack wave is very weak.
     * Weapons: knives and other implements from the restaurants, TODO: more?
     * Enemies: less, but much stronger animals. Some reprogrammed human robots, some with weak weapons. 
 
 TODO: redo the rest
 
-* greenery, only one level, but thrice the height with forks, hatchets, mowing equipment; densely overgrown with plants, strong animals, a bit of deformed animals and animal-robot unarmed hybrids
+* Level 5.5--8.5: greenery, only one level, but thrice the height with forks, hatchets, mowing equipment; densely overgrown with plants, strong animals, a bit of deformed animals and animal-robot unarmed hybrids, swimming pools and ponds
 
 * construction area (which means the area was either being refurbished or things were constructed there and moved to the other areas) with electric drills, pneumatic rivet setters and nail shooters, lots of rubble and empty spaces
 
