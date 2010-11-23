@@ -1,4 +1,4 @@
-See the general guidelines for the world creation at the start of the [[content]] page. All this page is tentative. Moreover, this is not yet the game's content, but a design draft, so it does no strive to be a good prose and in particular, it's not condensed. In time it may migrate to the [[content]] page.
+See the general guidelines for the world creation at the start of the [[content]] page. All this page is tentative. Moreover, this is not yet the game's content, but a design draft, so it does no strive to be a good prose and in particular, it's not condensed. In time it may migrate to the [[content]] page. Some of the questions posed here and elsewhere will be answered as the design of the game progresses, some will remain unanswered for the duration of the game and will be answered differently in different game endings (and in ultra heavy spoilers and code), some will remain open for the player to fill in.
 
 ### Setting
 
