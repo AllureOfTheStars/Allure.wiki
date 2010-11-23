@@ -41,19 +41,28 @@ A tentative draft of areas:
     * Weapons: knives and other implements from the restaurants, TODO: more?
     * Enemies: less, but much stronger animals. Some reprogrammed human robots, some with weak weapons. 
 
-TODO: redo the rest
+* Level 5.5--8.5: greenery, only one level, but thrice the height, plants everywhere
+    * Sectors: recreational areas with benches and pond, densely overgrown areas, swimming pool, zoo gone wrong
+    * Weapons: with forks, hatchets, scythes, mowing equipment, an electric saw of course
+    * Enemies: lots of strong animals, a bit of deformed animals and animal-robot unarmed hybrids, alien animals
 
-* Level 5.5--8.5: greenery, only one level, but thrice the height with forks, hatchets, mowing equipment; densely overgrown with plants, strong animals, a bit of deformed animals and animal-robot unarmed hybrids, swimming pools and ponds
+* Level 8.5-10.25: an area under construction 
+    * Sectors: lots of rubble and empty spaces
+    * Weapons: ectric drills, pneumatic hammers, hand rivet setters and nail shooters
+    * Enemies: construction robots armed with the above weapons, all animal-like variations, alien animals, unarmed alien robots
 
-* construction area (which means the area was either being refurbished or things were constructed there and moved to the other areas) with electric drills, pneumatic rivet setters and nail shooters, lots of rubble and empty spaces
-
-* an area/time window with personal weapons, such as pistols, shotguns; hunting weapons?
-
-* an area/time window with army weapons up to small grenades, without RPG or rocket launchers
-
+TODO: 
+* an area/time window with personal weapons, such as pistols, shotguns; hunting weapons
+* an area/time window with army weapons up to small stun grenades, without RPG or rocket launchers
 * an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble; make 3 such areas, first mostly melee weapons and close quarters levels, then mostly various strange weapons and strange rooms, at last mostly ranged weapons and quite open levels --- it's just aliens choosing weapons according to the terrain
-
 * a very tough alien area with varied terrain, where heroes at last can and at last want to smash whole level sections to pieces, very strong alien counterattacks, which push heroes back almost to the start of the ship, most of the ship gets smashed to pieces in the process, but the newly acquired potent ranged weapons work OK in open areas
 
-* the endgame area, large mostly empty cargo bay for the final battle (in zero gravity? with some outside human help?)
+* Level 39: the endgame battle area
+    * Sectors: large mostly empty halls, a bit of cover can be purchased by ripping down the sparse constructions and building week barricades from them, about the only smart tactical move possible, except the obvious frantic retreat to lower levels, is going around the level and attacking the enemy from behind, which he may decide to do first, if you don't
+    * Weapons: all alien weapons, lots of
+    * Enemies: the strongest badass alien force you've ever seen; assembled in rectangles and firing in volleys, two alien robot kinds you've never seen before
 
+* Level 40: the engine servicing rooms
+    * Sectors: mazes of machinery, one central room with main engine controls on a wall, bumping them wins this part of the game
+    * Weapons: sparse alien, including the best kind just lying on the floor, nobody expected you here
+    * Enemies: only aliens, half unarmed
