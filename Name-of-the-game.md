@@ -1,1 +1,3 @@
 The game has no name. Your ideas are very welcome.
+
+The current best idea is to name the game the same as the ship: Allure of the Space. Short version would be just Allure, which sounds a bit like a social game or dating simulator. No idea how it may sound in the ears of a native speaker...
