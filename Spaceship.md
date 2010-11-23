@@ -1,6 +1,6 @@
 ### Publicly available ship records
 
-Allure of the Space (named after a gigantic cruise ship of the early 21st century) is one of the long series of luxurious orbit-to-orbit cruise liners. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity, engines in the axle protruding from one plane, a meteor shield covering the other. This particular specimen has a sprawling multi-layer cargo bay instead of the usual armoured meteor shield on the front plane. The extra cargo capacity enables long space journeys or opportunistic cargo transport assignments on shorter routes.
+Allure of the Space (named after a gigantic cruise ship of the early 21st century) is one of the long series of luxurious orbit-to-orbit cruise liners. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity, nuclear reactor in the middle of the axle, engines protruding from the rear plane, a meteor shield covering the front plane. This particular specimen has a sprawling multi-layer cargo bay instead of the usual armoured meteor shield at the front. The extra cargo capacity enables long space journeys or opportunistic cargo transport assignments on shorter routes.
 
 The vessels of this kind are the largest passenger ships ever serially manufactured and the third largest including transport ships, but then, a lot of bigger ships is still produced ad-hoc, by wiring together cheap modules and primitive cargo hulls welded in space. This particular specimen was produced in a year and a half, 23 years ago, for long cruises to gas giants. It had a serious structural damage in a docking accident in Jupiter's gravity after a couple of years of service. Bought by a millionaire and refurbished as his private mobile space island . Affixing engines to a hollowed asteroid is more stylish, but rolling a big ship in asteroid rubble of various sizes is much cheaper and results in a faster unit. 
 
@@ -8,7 +8,7 @@ The ship is reported to have burned down in the Neptune atmosphere due to a navi
 
 ### The real story
 
-TODO: Was there any shady motive in the millionaire's purchase of the ship? How was it refurbished? What extra, secret installations and vaults? Did the millionaire's invite the aliens? How soon was he aware of the alien infestation? Why didn't he alert authorities? Why did he want the aliens killed? Why did he fly to Earth?
+TODO: Was there any shady motive in the millionaire's purchase of the ship? How was it refurbished? What extra, secret installations and vaults? What experiments and what space exploration was accomplished? Did the millionaire invite the aliens? How soon was he aware of the alien infestation? Why didn't he alert authorities? Why did he want the aliens killed? Why did he fly to Earth?
 
 See the alien backstory for what happened to the ship between they took control and had to temporarily relinquish control again to avoid detection.
 
@@ -66,7 +66,7 @@ TODO:
     * Weapons: all alien weapons, lots of
     * Enemies: the strongest badass alien force you've ever seen; assembled in rectangles and firing in volleys, two alien robot kinds you've never seen before
 
-* Level 40: the engine servicing rooms
-    * Sectors: mazes of machinery, one central room with main engine controls on a wall, bumping them wins this part of the game
+* Level 40: the nuclear reactor servicing rooms turned alien laboratory
+    * Sectors: mazes of human machinery, mazes of alien installations plugged into the reactor, one central room with main nuclear reactor controls on a wall, bumping them wins this part of the game
     * Weapons: sparse alien, including the best kind just lying on the floor, nobody expected you here
-    * Enemies: only aliens, half unarmed
+    * Enemies: only aliens nerds, half unarmed
