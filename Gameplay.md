@@ -30,6 +30,8 @@ Research is needed to see whether and why or why not contemporary infantry ever 
 
 Not all squad members take part in all battles. There are no separate missions, but a continuous combat, with all levels accessible at once and peace only if the heroes clear some area and fall back. So, if some heroes stay behind guarding something or if they are on separate levels, they will not take part in a particular local battle, but should get equal experience. In this setup, heroes may leave battle and join at any time or leave one battle and join another, if two are being fought at the same time.
 
+Fighting in a bit above Moon gravity at the last levels might be strange, but judging by the Moon walking videos, it's not extreme. Especially that there is not much space for Moon jumps inside the 3m high decks. TODO: How will the Coriolis effect affect aiming and shooting? TODO: Calculate the more and more limited FOV towards the centre of the ship stemming from the curvature. Probably even carbines don't use their full effective range, forget about sniper rilfes. This is great.
+
 ### Squad membership
 
 Old members are always kept forever and can't be sacked. For the mood and player's attachment to heroes they are not even allowed to die. Game ends if even one hero dies. Normally, heroes don't die, but get unconscious. If all are unconscious, the game ends.
@@ -45,6 +47,12 @@ Turn based, of course. But more like in roguelikes than in squad combat games. I
 ### Visibility and shooting
 
 The Field of View algorithm has to be fully symmetric. Firing and throwing will use analogous definition of accessibility as the Line of Sight implied by FOV, so if you can see it, it can see you and you can shoot it. Unless any better symmetric algorithm can be devised (unlikely), the following FOV will be used: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_field_of_view]] (or this with extreme permissiveness: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Precise_Permissive_Field_of_View]] or this [[http://roguebasin.roguelikedevelopment.org/index.php?title=Mutual_Visibility_Field_Of_View]]) and the following LOS: [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_lines]]. 
+
+###  Terrain
+
+The normal size of the visible portion of map on the screen is 65 x 180 tiles. With 1m by 1m tiles (this is a bit crowded on the battlefield, but 1m thick walls are already hard to explain, even with air ducts and various pipes inside), this fits the whole shortest level of the ship or one fifth of the longest. At 16:9 aspect ratio with standard X Window fixed 9x15 bold font you can fit 70 x 235 tiles on the 1920x1080 screen and it's quite readable on > 20' monitors. It lives us a few lines above and below for window titles, messages and status bar and a bit of space to the left for hero information, minimap and whatnot. Unless the user insists by resizing the window, scrolling is only needed in the vertical line. For comparison, Angband is 72x212, but most people don't view it all on screen at once, though some do.
+
+For general ideas about terrain types, see the relevant DESIGN.markdown section of the LambdaHack documentation.
 
 ### Items
 
