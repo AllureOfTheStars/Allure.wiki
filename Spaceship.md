@@ -1,10 +1,10 @@
 ### Publicly available ship records
 
-Allure of the Space (named after a gigantic cruise ship of the early 21st century) is one of the long series of luxurious orbit-to-orbit cruise liners. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity, nuclear reactor in the middle of the axle, engines protruding from the rear plane, a meteor shield covering the front plane. This particular specimen has a sprawling multi-layer cargo bay instead of the usual armoured meteor shield at the front. The extra cargo capacity enables long space journeys or opportunistic cargo transport assignments on shorter routes.
+Allure of the Space (named after a gigantic cruise ship of the early 21st century) was one of the long series of luxurious orbit-to-orbit cruise liners. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity through constant spinning. Nuclear reactor in the middle of the axle powering engines protruding from the rear plane, a meteor shield at the front. This particular specimen had a meteor shield in the form of a flat multi-layer cargo bay covering the front plane. Such extra cargo capacity enables long space journeys or opportunistic cargo transport assignments on shorter routes. It also makes the ship much thicker than usually: the length from the tip of the cargo bay to the end of the engines is almost two thirds of the diameter of the disk.
 
-The vessels of this kind are the largest passenger ships ever serially manufactured and the third largest including transport ships, but then, a lot of bigger ships is still produced ad-hoc, by wiring together cheap modules and primitive cargo hulls welded in space. This particular specimen was produced in a year and a half, 23 years ago, for long cruises to gas giants. It had a serious structural damage in a docking accident in Jupiter's gravity after a couple of years of service. Bought by a millionaire and refurbished as his private mobile space island . Affixing engines to a hollowed asteroid is more stylish, but rolling a big ship in asteroid rubble of various sizes is much cheaper and results in a faster unit. 
+The vessels of this kind are the largest passenger ships ever serially manufactured and the third largest including transport ships, but then, a lot of bigger ships is still produced ad-hoc, by wiring together cheap modules and primitive cargo hulls welded in space. This particular specimen was produced in a year and a half, 23 years ago, for long cruises to gas giants. It had a serious structural damage in a docking accident in Jupiter's gravity after a couple of years of service. A millionaire bought it then and refurbished as his private mobile space island. Affixing engines to a hollowed out asteroid is more stylish, but rolling a big ship in asteroid rubble of various sizes is much cheaper and results in a faster unit. The rocks were attached especially thickly around the central part of the Allure of the Space rotating disk, so it looked like a sponge ball squashed at the axle to half its length, with tips protruding.
 
-The ship is reported to have burned down in the Neptune atmosphere due to a navigation error 8 years ago. Only the millionaire and the ship's captain were on board, watching the gigantic storms on the Blue Planet. Both escaped in a space shuttle, had trouble transmitting an S.O.S, but were finally picked up. The millionaire returned to Earth and never ventured into space again. Quite understandable after what he's gone through.
+The ship is reported to have burned down in the Neptune atmosphere due to a navigation error 8 years ago. Only the millionaire and the ship's captain were on board at that time. Both escaped to a space shuttle docked at the surface of the spinning disc and catapulted away from the planet using the centrifugal force. Initially, they had trouble transmitting an S.O.S, but were finally found and picked up. The millionaire returned to Earth and never ventured into space again.
 
 ### The real story
 
@@ -13,8 +13,6 @@ TODO: Was there any shady motive in the millionaire's purchase of the ship? How 
 See the alien backstory for what happened to the ship between they took control and had to temporarily relinquish control again to avoid detection.
 
 ### Technology
-
-TODO: airlocks are tricky on a rotating ship, where are the entraces? How to board it?
 
 TODO: Ship's design. See http://en.wikipedia.org/wiki/Artificial_gravity. Let's settle for a ship rotating at 2.5 rpm, assuming that good drugs and exercises will be known to counter the Coriolis effect, which starts being a problem above 2 rpm. Then, for 1g at the floor of the first level, it has to be 288m in diameter. That's above half the length of the Empire State Building and of the largest oil tanker ever built, and more than two thirds of the length of the longest passenger sea vessel. It gives 144m radius. If decks are 3 meter high, then it's potentially 48 decks. The first level is supplies and meteor shield buffer. The second is the navigation deck where most of the crew works and lives. Then comes the passenger area, still very close to 1g, but a bit less is more fun. Gravity as little as that on the Moon (0.165g) appears at 40 and the remaining 8 decks are taken by the engines and fuel tanks, both of which also protrude towards the stern. The game arena is from level 1 to 38, level 39, the place of the last battle has special geometry (height? protruding into the cargo area? anything else? TODO) and at 40 are the engine servicing rooms;  entering them is victory. Fighting in a bit above Moon gravity might be strange, but judging by the Moon walking videos, it's not extreme. Especially that there is not much space for Moon jumps inside the 3m high decks. The longest decks will be 900m long, the 38th deck would be around 180m, which is 5 times shorter.
 
@@ -56,9 +54,13 @@ A tentative draft of areas:
     * Enemies: construction robots armed with the above weapons, all animal-like variations, alien animals, unarmed alien robots
 
 TODO: 
+
 * an area/time window with personal weapons, such as pistols, shotguns; hunting weapons
+
 * an area/time window with army weapons up to small stun grenades, without RPG or rocket launchers
+
 * an area/time window with available, working alien weapons; this may coincide with alien-built structure and/or a chaos/fractal chaos of rubble; make 3 such areas, first mostly melee weapons and close quarters levels, then mostly various strange weapons and strange rooms, at last mostly ranged weapons and quite open levels --- it's just aliens choosing weapons according to the terrain
+
 * a very tough alien area with varied terrain, where heroes at last can and at last want to smash whole level sections to pieces, very strong alien counterattacks, which push heroes back almost to the start of the ship, most of the ship gets smashed to pieces in the process, but the newly acquired potent ranged weapons work OK in open areas
 
 * Level 39: the endgame battle area
