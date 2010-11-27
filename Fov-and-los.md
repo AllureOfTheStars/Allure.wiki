@@ -1,6 +1,6 @@
 ### Visibility (FOV)
 
-Below are the required properties of the FOV algorithm. Most of them taken from [[discussion|http://roguebasin.roguelikedevelopment.org/index.php?title=Discussion:Field_of_Vision]]. The 'realistic shadows' properties from the discussion are disregarded because of the principle of gameplay over realism and because this game has a very small real world tile size (1m by 1m), so we can realistically expect that heroes peek around single pillars, room entrances, etc. No passwall monsters relaxes requirements, too.
+Below are the required properties of the FOV algorithm. Most of them taken from [[discussion|http://roguebasin.roguelikedevelopment.org/index.php?title=Discussion:Field_of_Vision]]. The 'realistic shadows' properties from the discussion are disregarded because of the principle of gameplay over realism and because this game has a very small real world tile size (1m by 1m), so we can realistically expect that heroes peek around the flimsy single pillars, room entrances, etc. The absence of passwall monsters relaxes requirements, too.
 
 1. symmetry (everything you see can see you, and vice versa) 
   2. digital lines (there is a [[digital line|http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_lines]] to every visible tile)
