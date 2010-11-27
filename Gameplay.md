@@ -52,7 +52,7 @@ The required properties of the FOV algorithm (most taken from [[discussion|http:
   2. digital lines (there is a [[digital line|http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_lines]] to every visible tile)
   3. efficiency (we'll have battles involving many friendly units)
   4. expansive wall display (you can see all of a room's walls while standing anywhere inside of it)
-  5. backing off doesn't improve vision (in a 1-tile wide corridor, partially diagonal, moving away from tiles does not make them visible)
+  5. retreating is safe (if you keep retreating into a corridor, once you are hidden from an immovable monster's sight, you stay hidden;  this applies for arbitrarily twisted width 1 corridors (probably enough to consider digital lines); with symmetry this implies that retreating doesn't improve you vision)
   6. no blind corners (moving diagonally around a corner does not place you in melee range of a previous non-visible tile)
   7. permissive (we'll have strange randomly filled areas, exploring them is tedious if there's lots of shadows)
   8. realistic physical interpretation of walls, so that visible = reachable by walking, if no translucent obstructions
@@ -70,7 +70,7 @@ The required properties of the LOS algorithm:
 1. symmetry (including the line to target, which should be the same as line from target)
   2. digital lines
   3. visible = directly targetable (implies that no trick shots required)
-  4. backing off into a corridor doesn't improve targetability
+  4. retreating is safe
 
 By setting visible = targetable and the properties of FOV, we get properties 3, 4. By drawing lines to target with Bresenham's line algorithm, swerving one tile, whenever required, we get 1 and 2.
 
