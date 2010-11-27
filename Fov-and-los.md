@@ -1,0 +1,27 @@
+### Visibility (FOV)
+
+Below are the required properties of the FOV algorithm. Most of them taken from [[discussion|http://roguebasin.roguelikedevelopment.org/index.php?title=Discussion:Field_of_Vision]]. The 'realistic shadows' properties from the discussion are disregarded because of the principle of gameplay over realism and because this game has a very small real world tile size (1m by 1m), so we can realistically expect that heroes peek around single pillars, room entrances, etc. No passwall monsters relaxes requirements, too.
+
+1. symmetry (everything you see can see you, and vice versa) 
+  2. digital lines (there is a [[digital line|http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_lines]] to every visible tile)
+  3. efficiency (we'll have battles involving many friendly units)
+  4. expansive wall display (you can see all of a room's walls while standing anywhere inside of it)
+  5. retreating is safe (if you keep retreating into a corridor, once you are hidden from an immovable monster's sight, you stay hidden;  this applies for arbitrarily twisted width 1 corridors (probably enough to consider digital lines); with symmetry this implies that retreating doesn't improve you vision)
+  6. no blind corners (moving diagonally around a corner does not place you in melee range of a previous non-visible tile)
+  7. permissive (we'll have strange randomly filled areas, exploring them is tedious if there's lots of shadows)
+  8. realistic physical interpretation of walls, so that visible = reachable by walking, if no translucent obstructions
+
+Property 5 is only satisfied by algorithms that analyze visibility from a section spanning the width of the corridor, not a finite set of points. The algorithms are beam casting (e.g, parallel beams starting from diagonals of a tile), digital FOV (visibility from a cross dividing a tile into 4 squares), Precise Permissive FOV (visibility from an 'X'  dividing a tile into 4 triangles). Beam casting is usually either costly or has artifacts. Digital FOV and Permissive FOV easily satisfy 4 and 6, which are not so natural for many other algorithms. Digital FOV satisfies 8 (walls are beveled and pillars are diamonds) and is more permissive than Permissive FOV, but the latter is much more efficient, at least in current implementations, and the digital lines to the invisible tiles are the less straight ones.
+
+Let's stick with [[Precise Permissive FOV|http://roguebasin.roguelikedevelopment.org/index.php?title=Precise_Permissive_Field_of_View]] and see what happens.
+
+### Targeting (LOS)
+
+The required properties of the LOS algorithm:
+
+1. symmetry (including the line to target, which should be the same as line from target)
+  2. digital lines
+  3. visible = directly targetable (implies that no trick shots required)
+  4. retreating is safe
+
+By setting visible = targetable and the properties of FOV, we get properties 3, 4. By drawing lines to target with Bresenham's line algorithm, swerving one tile, whenever required, we get 1 and 2.
