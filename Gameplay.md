@@ -50,6 +50,10 @@ See [[FOV and LOS]] for required properties and chosen algorithms.
 
 To simplify exploring, let's reveal all boring walls bordering any visible floor tile. We have no passwall monsters to worry about. Still do not mark the wall with the "currently visible" colour, to indicate that if the wall is removed the tile will not be inside FOV.
 
+In addition to FOV, there will be lights, both stationary and carried by the heroes. Perhaps also allow cameras and mirrors, stationary or carried by players, but the latter, increasing FOV range by 1, has to be restricted, e.g. by enemies shooting at them or at the place they deduce the hero may be.
+
+Throwing is limited by LOS, shooting by the spaceship curvature, which grows from level to level. The range restriction from curvature should never be smaller than the natural sight range. This implies the natural sight range should be less than the curvature range at the deepest level. TODO: compute and even increase the radius of the ship, if necessary to reduce curvature.
+
 ###  Terrain
 
 The normal size of the visible portion of map on the screen is 65 x 180 tiles. With 1m by 1m tiles (this is a bit crowded on the battlefield, but 1m thick walls are already hard to explain, even with air ducts and various pipes inside), this fits the whole shortest level of the ship or one fifth of the longest. At 16:9 aspect ratio with standard X Window fixed 9x15 bold font you can fit 70 x 235 tiles on the 1920x1080 screen and it's quite readable on > 20' monitors. It lives us a few lines above and below for window titles, messages and status bar and a bit of space to the left for hero information, minimap and whatnot. Unless the user insists by resizing the window, scrolling is only needed in the vertical line. For comparison, Angband is 72x212, but most people don't view it all on screen at once, though some do.
