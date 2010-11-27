@@ -57,9 +57,11 @@ The required properties of the FOV algorithm (most taken from [[discussion|http:
   7. permissive (we'll have strange randomly filled areas, exploring them is tedious if there's lots of shadows)
   8. realistic physical interpretation of walls, so that visible = reachable by walking, if no translucent obstructions
 
-Property 5 is only satisfied by algorithms that analyze visibility from a section spanning the width of the corridor, not a set of points. The algorithms are beam casting (e.g, parallel beams starting from diagonals of a tile), digital FOV (visibility from a cross dividing a tile into 4 squares), Precise Permissive FOV (visibility from an 'X'  dividing a tile into 4 triangles). Beam casting is usually either costly or has artifacts. Digital FOV and Permissive FOV easily satisfy 4 and 6, which are not so natural for many other algorithms. Digital FOV satisfies 8 (walls are beveled and pillars are diamonds) and is more permissive than Permissive FOV, but the latter is much more efficient, at least in current implementations, and the digital lines to the invisible tiles are the less straight ones.
+Property 5 is only satisfied by algorithms that analyze visibility from a section spanning the width of the corridor, not a finite set of points. The algorithms are beam casting (e.g, parallel beams starting from diagonals of a tile), digital FOV (visibility from a cross dividing a tile into 4 squares), Precise Permissive FOV (visibility from an 'X'  dividing a tile into 4 triangles). Beam casting is usually either costly or has artifacts. Digital FOV and Permissive FOV easily satisfy 4 and 6, which are not so natural for many other algorithms. Digital FOV satisfies 8 (walls are beveled and pillars are diamonds) and is more permissive than Permissive FOV, but the latter is much more efficient, at least in current implementations, and the digital lines to the invisible tiles are the less straight ones.
 
 Let's stick with [[Precise Permissive FOV|http://roguebasin.roguelikedevelopment.org/index.php?title=Precise_Permissive_Field_of_View]] and see what happens.
+
+To simplify exploring reveal all boring walls bordering any visible floor tile. We have no passwall monsters to worry about. Still do not mark the wall with the "currently visible" colour, to mark that if the wall is removed the tile will not be inside FOV.
 
 ### Targeting (LOS)
 
