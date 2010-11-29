@@ -48,7 +48,10 @@ Turn based, of course. But more like in roguelikes than in squad combat games. I
 
 See [[FOV and LOS]] for required properties and chosen algorithms.
 
-To simplify exploring, let's reveal all boring walls bordering any visible floor tile. We have no passwall monsters to worry about. Still do not mark the wall with the "currently visible" colour, to indicate that if the wall is removed the tile will not be inside FOV.
+To simplify exploring, let's reveal all boring walls bordering any visible floor tile. We have no passwall monsters to worry about. Still do not mark the wall with the "currently visible" colour, to indicate that if the wall is removed the tile will not be inside FOV. Instead of  "currently visible" colour of tile characters, consider dark grey background of all tiles outside FOV. There is also the "illuminated by somebody's light source" color to consider.
+
+As for targeting, no special color, but monsters visible by other players and in FOV (but not visible) may be reachable by 
+cycling targets with 'star'. For this, FOV has to be done with range equal to the ship's curvature or longest range of weapons in the hero's possession. Alternatively, when targetting an out of FOV monster by hand, draw a digital (permissive) line to determine if it's in FOV and the info displayed. If success, the line will be displayed. Alternatively, let 'star' cycle through all monsters visible by anybody and skip those that fail the digital line test. Should still be faster than FOV, except for big battles with one hero in a closet.
 
 In addition to FOV, there will be lights, both stationary and carried by the heroes. Perhaps also allow cameras and mirrors, stationary or carried by players, but the latter, increasing FOV range by 1, has to be restricted, e.g. by enemies shooting at them or at the place they deduce the hero may be.
 
