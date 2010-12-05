@@ -13,7 +13,7 @@ Below are the required properties of the FOV algorithm. Most of them taken from 
 
 Property 5 is only satisfied by algorithms that analyze visibility between continuous sections of each of the two tiles, spanning the width of the corridor, not a small set of points in one of the tiles. Such algorithms are beam casting (e.g, parallel beams starting from diagonals of a tile), Digital FOV (visibility from a cross dividing a tile into 4 squares) and Precise Permissive FOV (visibility from an 'X'  dividing a tile into 4 triangles). Beam casting is usually either costly or has artifacts. Digital FOV and Permissive FOV easily satisfy 4 and 6, which are not so natural for many other algorithms. Digital FOV satisfies 8 (walls are beveled and pillars are diamonds) and is more permissive than Permissive FOV, but the latter is much more efficient, at least in current implementations, and the digital lines to the invisible tiles are the less straight ones.
 
-Let's stick with [[Precise Permissive FOV|http://roguebasin.roguelikedevelopment.org/index.php?title=Precise_Permissive_Field_of_View]] and see what happens.
+PFOV prototype is clean-room implemented at [[https://github.com/Mikolaj/LambdaHack/blob/master/src/FOV.hs]], according to the description in [[Precise Permissive FOV|http://roguebasin.roguelikedevelopment.org/index.php?title=Precise_Permissive_Field_of_View]]. It should be easy to transform into Digital FOV, as described in [[http://roguebasin.roguelikedevelopment.org/index.php?title=Digital_field_of_view_implementation]] and it does not look it will be much slower, except that it makes more tiles visible. Which FOV will be used depends on FOV<>LOS and other [[wild ideas]].
 
 ### Targeting (LOS)
 
@@ -21,7 +21,7 @@ The required properties of the LOS algorithm:
 
 1. symmetry (including the line to target, which should be the same as line from target)
   2. digital lines
-  3. visible = directly targetable (implies that no trick shots required)
+  3. can be hit = is directly targetable (no trick shots required)
   4. retreating is safe
 
-By setting visible = targetable and the properties of FOV, we get properties 3, 4. By drawing lines to target with Bresenham's line algorithm, swerving one tile, whenever required, we get 1 and 2.
+By setting visible = targetable (still under debate) and the properties of FOV, we get properties 3, 4. By drawing lines to target with Bresenham's line algorithm, swerving one tile, whenever required, we get 1 and 2.
