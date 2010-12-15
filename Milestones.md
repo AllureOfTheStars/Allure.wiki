@@ -1,6 +1,6 @@
-*  v. 0 LambdaHack *done*
+*  v. 0 LambdaHack  *done*
  
-    * v. 0.1 symmetric FOV
+    * v. 0.1 symmetric FOV  *done^
     * v. 0.2 squad combat
     * v. 0.3 toroidal levels of the right size, diminishing as you *ascend*,  to win,  bump into a console on level 10
     * v. 0.4 ranged combat, ammo, changing level curvature limits range, level 7 of double height
