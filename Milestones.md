@@ -1,9 +1,14 @@
 *  v. 0 LambdaHack  *done*
  
     * v. 0.1 symmetric FOV  *done*
-    * v. 0.2 squad combat
-    * v. 0.3 toroidal levels of the right size, diminishing as you *ascend*,  to win,  bump into a console on level 10
-    * v. 0.4 ranged combat, ammo, changing level curvature limits range, level 7 of double height
+    * v. 0.2 squad combat (melee)
+    * v. 0.3.1 mark visible and lit area
+    * v. 0.3.2 decide LOS
+    * v. 0.3.3 targeting (display info about target monster), look mode
+    * v. 0.3.4 ranged combat, ammo
+    * v. 0.4.1 levels ascend, to win, bump into a console on level 10 
+    * v. 0.4.2 toroidal levels of the right size, diminishing as you ascend
+    * v. 0.4.3 changing level curvature limits range, level 7 of double height
     * v. 0.5 monsters compatible with plot
     * v. 0.6 items compatible with plot
     * v. 0.7 themed level sections, a few basic themes compatible with plot
