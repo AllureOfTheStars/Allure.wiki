@@ -24,4 +24,4 @@ The required properties of the LOS algorithm:
   3. can be hit = is directly targetable (no trick shots required)
   4. retreating is safe
 
-By setting visible = targetable (still under debate) and the properties of FOV, we get properties 3, 4. By drawing lines to target with Bresenham's line algorithm, swerving one tile, whenever required, we get 1 and 2.
+By setting visible = targetable (that's the choice for this game) and the properties of FOV, we get properties 3, 4. By drawing lines to target with Bresenham's line algorithm, swerving one tile, whenever required, we get 1 and 2.
