@@ -1,5 +1,4 @@
 *  v. 0 LambdaHack  *done*
- 
     * v. 0.1 symmetric FOV  *done*
     * v. 0.2 squad combat (melee)  *done*
     * v. 0.3.1 basic, multi-level look mode   *done*
@@ -14,15 +13,9 @@
     * v. 0.7 balance combat via hero fatigue, etc.
     * v. 0.8 themed level sections, a few basic themes compatible with plot
     * v. 0.9 ....
-
 * v. 1 squad combat with enough content for 40 levels, mildly balanced
-
 * v. 2 squad combat and building defenses, balanced, no friendly AI, no trade, weapons still found in caches
-
 * v. 3 big battles with friendly AI, linear plot introducing friendlies, one winning condition
-
 * v. 4 fixed route through the Solar System, trade and peaceful ship upgrades
-
 * v. 5 all gameplay, including free space travel, slightly nonlinear plot
-
 * v. 6 and beyond: more plot, more content, more branching, more winning conditions, possibly spaceship battles
