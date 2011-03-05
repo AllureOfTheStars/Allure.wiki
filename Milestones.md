@@ -2,10 +2,10 @@
  
     * v. 0.1 symmetric FOV  *done*
     * v. 0.2 squad combat (melee)  *done*
-    * v. 0.3.1 basic, multi-level look mode 
+    * v. 0.3.1 basic, multi-level look mode   *done*
     * v. 0.3.2 mark visible and lit area
-    * v. 0.3.3 targeting (display info about target monster)
-    * v. 0.3.4 ranged combat, ammo
+    * v. 0.3.3 ranged combat, ammo
+    * v. 0.3.4 targeting (describe target, show * and / commands)
     * v. 0.4.1 levels ascend, to win, bump into a console on level 10 
     * v. 0.4.2 toroidal levels of the right size, diminishing as you ascend
     * v. 0.4.3 changing level curvature limits range, level 7 of double height
