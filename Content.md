@@ -14,7 +14,7 @@ Since the material of this section is the most likely to get published together 
 
 ###  Open content
 
-* [[general setting]
+* [[general setting]]
 * [[history background]]
 * [[technology background]]
 * [[object descriptions]]
