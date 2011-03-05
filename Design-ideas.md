@@ -5,9 +5,7 @@ The game will be at the same time a dungeon crawler, squad combat game, tower de
 The drafts and ideas:
 
 * [[script]]
-
 * [[gameplay]]
-
 * [[coding]]
 
 Here are [[dead ideas]] that did not fit into the game, but may make sense in a mod, variant or another game.
