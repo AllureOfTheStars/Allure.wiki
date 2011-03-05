@@ -1,3 +1,11 @@
+### Game modes
+
+The game involves many different activities: exploration, combat, building defenses, trading. But some people only enjoy a subset of activities and others enjoy increased difficulty through disabling some (no trading, combat without defenses, pure tower defense with automatic combat). It's also easier to learn the game starting with only tactical combat, say.
+
+So the plan is that each of the activities can be disabled (ironman mode; only the absolute essentials are provided, deus ex machina, as the game progresses). Each will also have a fairly generous and deterministic auto-pilot mode, providing as much resources as an experienced player would and perhaps with a bit more visualization and justification than in ironman mode. This gives a few dozen game modes to balance (even ironman modes have to be balanced, since they should be terribly difficult, but not randomly impossible). 
+
+The auto-combat and auto-building defenses may at some point be done not just by estimating the plausible outcomes, but via AI borgs that simulate every little player action. These are very useful for balancing and testing and should perform somewhere between the ironman and auto-pilot modes. A borg with all other modes set to auto-pilot should usually manage to win the game. A borg with all options at ironman is doomed, but should theoretically have a chance of winning after a millennium of attempts. I doubt the AI will ever be up to the task, though.
+
 ### Game milestones
 
 Most milestones should be about new weapons available (and armor, etc.). The plot should support that and add flavour, e.g. with arriving armed external actors or with shopping for weapons on newly visited planetary orbit. In the worst case and in the early stages of development, the new weapons will lay on the floors and some may be carried by aliens, according to the depth and area of the ship, like greenery, area under construction, millionaire's arsenal, etc. See the [[spaceship]] page for details. Entering the new areas, with the new weapons, will require exploring, tough fights, then fortifying the terrain and then fighting back much stronger, counterattacking  alien forces on the known terrain, sometimes falling back steadily to earlier, fortified levels. 
