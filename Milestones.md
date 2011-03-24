@@ -7,7 +7,8 @@
     * v. 0.3.4 targeting (cycle targets, show target status)
     * v. 0.3.5 magic that swaps control of hero/monster; summons
     * v. 0.3.6 a bit more LambdaHackish content
-    * v. 0.3.7 first draft of hero fatigue; heroes help heroes
+    * v. 0.3.7 teach monsters to use all of the above
+    * v. 0.3.8 first draft of hero fatigue; heroes help heroes
     * v. 0.4.1 levels ascend, to win, bump into a console on level 10 
     * v. 0.4.2 toroidal levels of the right size, diminishing as you ascend
     * v. 0.4.3 changing level curvature limits range, level 7 of double height
