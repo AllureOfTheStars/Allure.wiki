@@ -1,6 +1,7 @@
 *  v. 0 LambdaHack  *done*
     * v. 0.1 symmetric FOV  *done*
     * v. 0.2 squad combat (melee)  *done*
+    * v. 0.3.0 old LambdaHack with optional new features *done*
     * v. 0.3.1 basic, multi-level look mode  *done*
     * v. 0.3.2 mark visible and lit area  *done*
     * v. 0.3.3 rudimentary ranged combat  *done*
@@ -9,6 +10,7 @@
     * v. 0.3.6 a bit more LambdaHackish content
     * v. 0.3.7 teach monsters to use all of the above
     * v. 0.3.8 first draft of hero fatigue; heroes help heroes
+    * v. 0.4.0 improved LambdaHack, with new features enabled
     * v. 0.4.1 levels ascend, to win, bump into a console on level 10 
     * v. 0.4.2 toroidal levels of the right size, diminishing as you ascend
     * v. 0.4.3 changing level curvature limits range, level 7 of double height
