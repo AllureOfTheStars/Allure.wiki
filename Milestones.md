@@ -3,8 +3,8 @@
     * v. 0.2 squad combat (melee)  *done*
     * v. 0.3.1 basic, multi-level look mode  *done*
     * v. 0.3.2 mark visible and lit area  *done*
-    * v. 0.3.3 ranged combat, projectile animation
-    * v. 0.3.4 targeting (cycle targets, show target status)
+    * v. 0.3.3 rudimentary ranged combat  *done*
+    * v. 0.3.4 targeting cursor, cycle monster targets  *done*
     * v. 0.3.5 magic that swaps control of hero/monster; summons
     * v. 0.3.6 a bit more LambdaHackish content
     * v. 0.3.7 teach monsters to use all of the above
