@@ -12,20 +12,7 @@ The primary gameplay qualities influencing the world building are originality, d
 
 Since the material of this section is the most likely to get published together with the game, I repeat here the legal notice from the main wiki page: *The game will be released under GNU AGPL. Please contribute to this wiki only if you irrevocably agree to release your contributions under the GNU AGPL license. If you don't agree, please use the Issues interface instead.*
 
-###  Open content
-
-* [[general setting]]
-* [[history background]]
-* [[technology background]]
+* [[actor descriptions]]
 * [[object descriptions]]
+* [[terrain descriptions]]
 * [[room descriptions]]
-* [[open Allure of the Space data]]
-* [[open Allure of the Space history]]
-* [[our backstories]]
-
-### Spoiling content
-
-* [[spoiling Allure of the Space data]]
-* [[spoiling Allure of the Space history]]
-* [[neutral backstories]]
-* [[enemy backstories]]
