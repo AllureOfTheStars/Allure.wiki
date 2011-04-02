@@ -12,7 +12,22 @@ The primary gameplay qualities influencing the world building are originality, d
 
 Since the material of this section is the most likely to get published together with the game, I repeat here the legal notice from the main wiki page: *The game will be released under GNU AGPL. Please contribute to this wiki only if you irrevocably agree to release your contributions under the GNU AGPL license. If you don't agree, please use the Issues interface instead.*
 
-* [[actor descriptions]]
-* [[object descriptions]]
+### Accompanying materials
+
+* [[manual]]
+* [[modding instructions]]
+
+### Fixed in-game content
+
+* [[human object descriptions]]
+* [[animal descriptions]]
 * [[terrain descriptions]]
+* [[hint notes]]
+
+### Building blocks of procedurally generated content
+
+* [[alien object descriptions]]
+* [[human descriptions]]
+* [[robot descriptions]]
+* [[alien descriptions]]
 * [[room descriptions]]
