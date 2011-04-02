@@ -1,5 +1,3 @@
-This page is part of the game's [[content]]. The text should agree with design drafts from the [[script]] page.
-
 ### The times
 
 ### The important recent events
