@@ -12,7 +12,7 @@ Lots of today's technology is still in use, with different brands, slight usabil
 
 TODO: Ideas are welcome about the political ramification of Solar System colonization. Are colonies owned by corporations? States? Either? No ownership of whole colonies, which are administrated by United Nations or professional administrators hired by all owners of colony properties? What about jurisdiction? Police? Prolonged compulsory schooling for employee children (welfare states, remember)?
 
-The game takes place on a particular [[spaceship]], which is moving throughout the Solar System.
+The game takes place on a particular [[spaceship]], which is moving throughout the Solar System. Here go details about the [[general setting]].
 
 ### Alien background
 
