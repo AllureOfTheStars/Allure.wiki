@@ -2,6 +2,9 @@
 
 The drafts and ideas can be found on the following pages:
 
+* [[general setting]]
+* [[backstory]]
+* [[spaceship]]
 * [[script]]
 * [[gameplay]]
 * [[coding]]
