@@ -1,6 +1,4 @@
-### The tone and goals
-
-The game is meant to be highly replayable via randomization and procedural content generation. Spoiler warnings are needed, however, because the plot and the setting are not procedurally generated. Even after the first play-through not all mysteries are solved and different choices lead to different endings, with their unique endgames and complementary or partially contradictory explanations. However, spoilers are never needed for gameplay. In particular, all numbers that are not readily available through UI or game documentation, are randomized each game and related text content is reassembled accordingly.
+### Tone and goals
 
 The game has a serious tone, so the depiction of the world should be fairly realistic, but needn't be very detailed. Gameplay over realism, any time. Humor is OK, in the same way it is in serious (English) nonfiction books. Abstract user interface strains the suspension of disbelief quite a lot, so any additional winking to the player or meta-jokes would ruin immersion. The texts should never refer to the 'game' and the 'player', but to the world and to the characters inhabiting it. 
 
