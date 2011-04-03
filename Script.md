@@ -1,3 +1,7 @@
+The game's content is procedurally generated, but the story is mostly fixed and so is the general progression of game milestones, difficulty and tactical options. However, since the story is reconstructed by the player from the randomized bits and pieces and from the reaction of the world to the player actions, the detailed shape of the story depends heavily on the player's imagination, his preferred speed of play (no much pressure there), his choices (there are multiple endings) and even on the random setup of any particular game. 
+
+The general game progression is structured via the ascent through the spaceship levels and so is described as part of the [[spaceship]] design. The plot is loosely interwoven within the progression and the tempo and ordering of story elements that reach the player is even less predetermined and leaves a lot of room for mystery, deduction and surprise. Here we will summarize the story in a condensed form bereft of wonder and drama, which constitutes the worst kind of spoilers, though we will omit the heavy spoilers that are revealed to the player only at the end of the game (and only in some of the endings).
+
 ### Plot outline
 
 The plot will resolve the problems of [[failed plot 1]] taking some elements from [[failed plot 2]]. It will incorporates Elite-like space trade and, depending on player decisions, space piracy, interstellar politics, interspecies sex and more. It has a strong "there are nasty aliens in my barn, but nobody believes me' undercurrent to it, but is deadly serious. TODO.
