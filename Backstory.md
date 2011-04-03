@@ -18,6 +18,8 @@ After many years, by chance, the ship gets recognized for what it is and boarded
 
 Not much should be said about the heroes past and it should be gender-neutral. The player will have the ability to change names and sex of the heroes and write a few sentences of background for each character. Assignment of starting skills may generate a default background, with some random elements.
 
+They are Good Guys, but not perfect. They never disobey the player in the middle of a fight, but are free to have doubts and personal dramas in response to game events. This helps primarily to attach the player to the heroes, but may also slightly influence their advancement throughout the game. Any deep message or moral beyond "it's fun to be good, even if you die a lot" should be subtle, open to interpretations and, ideally, emerging more from the gameplay than the script.
+
 They've spent the last few years working in space. Most of them in pilot and engineering roles on different ships. Mostly merchant ships and mostly serving new, risky routes, e.g., to the Kuiper Belt. No active military nor police, but depending on the skills some may have military past. A scientist and a physical worker are possible, too. Each of them has a fair amount of savings from the years of hard work and a growing hunger of independence. And sunlight.
 
 ### Heroes' backstory
