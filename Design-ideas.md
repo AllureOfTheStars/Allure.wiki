@@ -4,7 +4,7 @@ The game is meant to be highly replayable via randomization and procedural conte
 
 The primary gameplay qualities influencing the world building are originality, distinct mood, replayability, open and emergent gameplay, the sense of owning and building something. Second come immersion, attachment to the heroes, good story linked with game milestones the player looks forward to, player comfort.  The setting should also contribute to the ease of developing, extending and modding the game, so it has to be simple and accessible, within reason.
 
-The draft texts are not the game's [[content]], so they do not strive to be good prose and, in particular, they are not condensed. Some of the questions posed in the subpages below will be answered as the design of the game progresses, some will remain unanswered for the duration of the game and will be answered differently in different game endings (and in ultra heavy spoilers and code), others will remain open for the players to create their own interpretations and explanations.
+The draft texts below are not the game's [[content]], so they do not strive to be good prose and, in particular, they are not condensed. Some of the questions posed in the subpages will be answered as the design of the game progresses, some are intended to be answered differently in different game endings (and in ultra heavy spoilers and code), others will remain open for the players to create their own interpretations and explanations.
 
 * [[general setting]]
 * [[backstory]]
