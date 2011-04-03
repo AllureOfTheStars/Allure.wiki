@@ -8,14 +8,14 @@ Since the material of this section is likely to get published together with the 
 ### Fixed in-game content
 
 * [[human object descriptions]]
-* [[animal descriptions]]
+* [[animal actor descriptions]]
 * [[terrain descriptions]]
 * [[hint notes]]
 
 ### Building blocks of procedurally generated content
 
 * [[alien object descriptions]]
-* [[human descriptions]]
-* [[robot descriptions]]
-* [[alien descriptions]]
+* [[human actor descriptions]]
+* [[robot actor descriptions]]
+* [[alien actor descriptions]]
 * [[room descriptions]]
