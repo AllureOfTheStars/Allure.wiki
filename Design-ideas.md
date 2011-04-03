@@ -1,6 +1,8 @@
-**All subpages of this page contain spoilers.**
+**All subpages of this page, except [[general setting]], contain spoilers.**
 
-This is not yet the game's content, but a design draft, so it does no strive to be a good prose and in particular, it's not condensed. In time some of it may migrate to the [[content]] page. Some of the questions posed here will be answered as the design of the game progresses, some will remain unanswered for the duration of the game and will be answered differently in different game endings (and in ultra heavy spoilers and code), some will remain open for the players to create their own interpretations and explanations.
+The game is meant to be highly replayable via randomization and procedural content generation. Spoiler warnings are needed, however, because the plot is not procedurally generated, though not linear, either. Even after the first play-through not all mysteries are solved and different choices lead to different endings, with their unique endgames and complementary or partially contradictory explanations. However, spoilers are never needed for gameplay. In particular, all numbers that are not readily available through UI or game documentation, are randomized each game and related text content is reassembled accordingly.
+
+The drafts are not the game's [[content]], so the texts do not strive to be good prose and in particular, the they are not condensed. Some of the questions posed here will be answered as the design of the game progresses, some will remain unanswered for the duration of the game and will be answered differently in different game endings (and in ultra heavy spoilers and code), some will remain open for the players to create their own interpretations and explanations.
 
 The drafts and ideas can be found on the following pages:
 
