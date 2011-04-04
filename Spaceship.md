@@ -30,7 +30,7 @@ The lifts are dead and the lift shafts are inaccessible. There is only one set o
 
 A tentative draft of areas:
 
-* Level 1: airlock and nearby stairs to level 2. The level is a buffer against meteor hits, so there are no human cabins and lots of strong doors; the ones around the airlock area are closed and corridors are obstructed, so most of level 1 will be explored after visiting level 2.
+* Level 1: airlock and nearby stairs to level 2. The level is a buffer against meteor hits, so there are no human cabins and lots of strong doors; the ones around the airlock area are closed and corridors are obstructed, so most of level 1 will be explored after visiting level 2. Double height to fit the water-treatment basins.
     * Sectors:  water recycling basins, with plants and water-liking animals, water filters, some chemistry stuff. Life support machinery rooms (for simplicity, breaking these does not ever disrupt life support), various supplies storage rooms.
     * Weapons: fists and clubs.
     * Enemies: animals, most of the assassin type (low HP, high damage, attack from hiding). Most die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they can't open doors, so it's easy to avoid serious danger.
