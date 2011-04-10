@@ -8,13 +8,13 @@
     * v. 0.3.4 targeting cursor, cycle monster targets  *done*
     * v. 0.3.5 magic to control a monster; summons  *done*
     * v. 0.3.6 a bit more LambdaHackish content  *done*
-    * v. 0.3.7 teach monsters to use all of the above
-    * v. 0.3.8 first draft of hero fatigue; heroes help heroes
-    * v. 0.4.0 improved LambdaHack, with new features enabled
+    * v. 0.3.7 teach monsters to use all of the above  *done*
+    * v. 0.4.0 improved LambdaHack, with new features enabled  *done*
     * v. 0.4.1 simplify and change the engine towards Angband 
     * v. 0.4.2 levels ascend, to win, bump into a console on level 10 
     * v. 0.4.3 toroidal levels of the right size, diminishing as you ascend
     * v. 0.4.4 changing level curvature limits range, level 7 of double height
+    * v. 0.4.5 first draft of hero fatigue; heroes help heroes
     * v. 0.5 monsters compatible with plot
     * v. 0.6 items compatible with plot
     * v. 0.7 balance combat via hero fatigue, etc.
