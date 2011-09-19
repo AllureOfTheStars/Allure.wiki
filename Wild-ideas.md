@@ -23,3 +23,4 @@
 * arbitrary undo and redo, unless RNG was used (dungeon generation has to be lazy, then, so that discovery triggers RNG)
 * an idea from 7DRL Rook: sometimes, when a move would get a character incapacitated, let him slip instead, or otherwise fumble, or perhaps experience an alien intervention through ship's tumble forces or the light being switched off, a small animal/robot jumping down from the ceiling 
 * add sound effects, but only of things the player does not see; perhaps also sound cues, ominous sounds when something bad happens, e.g., a monster is spawned, will appear around a corner next turn, levels up, finds an object
+* an idea from Vicious Orcs: give character background when looking at the character avatar, similarly with special terrain features and plot elements
