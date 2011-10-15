@@ -27,3 +27,5 @@
 * another inspired by Vicious Orcs: bring up inventory menu with 'i' or via mous;, move and select with dir keys and enter or with mouse; exit after the first action performed, unless a different key is used (with Shift?)
 * have a funny way to quit (or start over). Something more interesting and flavourful than pressing Q, but not much more difficult. Show a screen of stats of how this crew would fare in the future and what their end would be.
 * steal stuff from kusemono by Oohara Yuuma. We already share things by coincidence, e.g., digital FOV with recursive shadowcasting, peeking into other levels in examine mode, repeating a key cancels command, monsters remembering last visible hero position. Compare those and steal perhaps monster sight, its visualization by cardinal direction lines originating at heroes, heard monsters denoted by ?, monster attitudes, monsters sharing heroes positions, stabbing.
+* add elements of minesweeper, but for building things intead of discovering mines, with hard difficulty, but when stepping on the "mine" only wastes some time, not destroys anything.
+
