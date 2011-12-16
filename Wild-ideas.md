@@ -29,3 +29,4 @@
 * add elements of minesweeper, but for building things intead of discovering mines, with hard difficulty, but when stepping on the "mine" only wastes some time, not destroys anything.
 * avoid everything in http://na.leagueoflegends.com/board/showthread.php?t=293417
 * justify the significant role of state (and state police), despite the power of corporations, by mentioning that all banks went bankrupt during an economic crisis and were nationalized, so the state manages the money _and_ takes the profits from that activity. No need to go into the details about the scale of underground banking, etc. 
+* not so wild an idea: keep checking that we adhere to most principles of http://www.incursion-roguelike.org/TechPaper%20%28Web%20Version%29.htm
