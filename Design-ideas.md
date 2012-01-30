@@ -11,6 +11,5 @@ The draft texts below are not the game's [[content]], so they do not strive to b
 * [[spaceship]]
 * [[script]]
 * [[gameplay]]
-* [[coding]]
 
 Here are [[dead ideas]] that did not fit into the game, but may make sense in a mod, variant or another game.
