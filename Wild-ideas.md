@@ -25,3 +25,4 @@
 * consider this (and other articles from the series): http://dankline.wordpress.com/2012/01/26/the-rema-model-part-4-experiment-games
 * somewhere have an over-the-top cover or start screen, or something, perfectly rendered in 3D with real 3D terrain, with lots of particles and lightning effects, dashing heroes with sparkling teeth, swinging on a rope with a rescued heroine, etc., for a wonderful contrast with the ASCII or abstract tiles graphics of the actual game
 * explore the dungeon to the east (right), at least in the first couple of levels. Make breaking through to the western (left) side costly, unless the whole level is traversed, wrapping around close to the starting place (the ship is a fat disc, levels are toroidal). A HUD pane on the left 1/10th of the screen then makes sense visually and to avoid misclicks.
+* an idea from FTL: have attacks that don't subtract HP, but only disable movement or attacks or vision or evasion, etc.
