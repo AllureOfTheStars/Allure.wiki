@@ -22,7 +22,7 @@ After many years, by chance, the ship gets recognized for what it is and boarded
 
 ### Heroes' background
 
-Not much should be said about the heroes past and it should be gender-neutral. The player will have the ability to change names and sex of the heroes and write a few sentences of background for each character. Assignment of starting skills may generate a default background, with some random elements.
+Not much should be said about the heroes past and it should be gender-neutral. The player will have the ability to change names and sex of the heroes and write a few sentences of background for each character. Assignment of starting skills may generate a default background, with some random elements. There will be no romance in the script. Supposedly, there's just no time when lives are at stake. But the player is free to role-play any romance the player wants, using for this, e.g., the ability to rename and describe characters, rooms and items.
 
 They are Good Guys, but not perfect. They never disobey the player in the middle of a fight, but are free to have doubts and personal dramas in response to game events. This helps primarily to attach the player to the heroes, but may also slightly influence their advancement throughout the game. Any deep message or moral beyond "it's fun to be good, even if you die a lot" should be subtle, open to interpretations and, ideally, emerging more from the gameplay than the script.
 
