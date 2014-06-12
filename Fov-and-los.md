@@ -1,1 +1,1 @@
-See https://github.com/kosmikus/LambdaHack/wiki/Fov-and-los.
+See https://github.com/LambdaHack/LambdaHack/wiki/Fov-and-los.
