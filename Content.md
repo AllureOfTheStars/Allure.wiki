@@ -6,7 +6,7 @@ The game has a serious tone, so the depiction of the world should be fairly real
 
 The world design should be guided by gameplay considerations, while remaining consistent. Even serious oversimplifications and holes are OK, as long as they can be mitigated as the game is developed further. Clearly unrealistic level of abstraction, like in unnamed generic pistols shooting in perfectly straight lines, is absolutely fine, at least at the start. Space opera cliches and sloppy physics (FTL, walking skeletons, time travel paradoxes, humanoid aliens, photos of ghosts, etc.) are not fine and could poison the mood permanently.
 
-Since the material of this section is likely to get published together with the game, I repeat here the legal notice from the main wiki page: *The game will be released under GNU AGPL. Please contribute to this wiki only if you irrevocably agree to release your contributions under the GNU AGPL license. If you don't agree, please use the Issues interface instead.*
+Since the material of this section is likely to get published together with the game, please make sure you are OK with the legal conditions from the wiki footer down below.
 
 ### Accompanying materials
 
