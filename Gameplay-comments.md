@@ -4,4 +4,3 @@ Please share your feelings and thoughts about gameplay (or anything related to t
 
 * The game feels too short.
 * The game is, in a way, too easy and, in a way, too difficult.
-* Playing an empty game without a name feels confusing.
