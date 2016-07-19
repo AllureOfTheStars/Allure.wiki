@@ -153,10 +153,11 @@ The player cannot steer the hero into the acid pool not by physical
 impossibility, but by the self preservation instinct of the hero.
 So, an acid pool is in the same category as empty floor and it's up to the
 monster AI routines to check if the monster has wings (and a brain of any size)
-before entering. Such tiles should probably be marked as "damage this large
-unless flying". Similarly with water and swimming, lava pool and fire
-resistance, poison cloud and poison resistance, etc. No action is forbidden
-there, but each action has consequences.
+before entering. Similarly with water and swimming, lava pool and fire
+resistance, poison cloud and poison resistance, etc.
+The damage from fire/drowning/poison depends on the time
+the actor spends inside the tile and so on the actor's speed while passing.
+No action is forbidden there, but each action has consequences.
 
 ### Items
 
