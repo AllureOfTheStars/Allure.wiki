@@ -95,19 +95,20 @@ or is hit or when distant (but not too distant?) monsters fight or when
 a level is eerie silent, when the hero enters.
 
 Monsters can interact directly and non-destructively with dungeon tiles
-in the following ways: they can move trough, see through, shoot through
-and smell (or inhale) across.
+in the following ways: they can move trough, throw objects across, 
+shoot through, smell (or inhale) across and see through. 
 
 Three different kinds of things can pass through a tile:
 
   * objects: big, slow, pushy things (monsters passing through tiles
-    and throwing objects from inventory across tiles)
+    and thrown objects from inventory passing across tiles)
     (for simplicity I assume that if big objects can move through,
-    small thrown objects can as well; no Kevlar curtains nor automatic doors)
+    small thrown objects can as well; no Kevlar or other heavy curtains 
+    nor automatic doors)
 
   * missiles and gases: monsters shooting small, fast and sharp things
-    (arrows and bolts from the quiver) and monsters inhaling tiny, 
-    slow particles (smoke, fog, poisonous gases)
+    (bullets, arrows, bolts) and monsters inhaling tiny, 
+    slow particles (smoke, fog, poisonous gases) that extend over tiles
     (for simplicity I assume that if projectiles can get through,
     so can gasses (no self-sealing rubber walls) and the reverse (no vents in walls)
 
@@ -115,7 +116,7 @@ Three different kinds of things can pass through a tile:
     through a cloth or produces a distorted image though a waterfall
     does not count)
 
-For the ultimate KISS, to avoid a separate action of shooting and/or 
+For the ultimate KISS, to avoid a separate action of throwing and shooting and/or 
 a separate object flag for "tiny/sharp/gaseous", I treat all objects,
 missiles and gases the same.
 
@@ -126,7 +127,8 @@ Consequently, room lighting and monster field of view calculations
 are very loosely coupled.
 
 Below are tables with examples of different tile kinds, with objects
-and missiles/gasses separated, to illustrate the design space.
+and missiles/gasses separated, despite them treated the same in the game,
+to illustrate the design space.
 
 The case of tiles that can be shot through and smelled through:
 
