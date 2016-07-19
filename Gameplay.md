@@ -102,20 +102,22 @@ Three different kinds of things can pass through a tile:
 
   * objects: big, slow, pushy things (monsters passing through tiles
     and throwing objects from inventory across tiles)
+    (for simplicity I assume that if big objects can move through,
+    small thrown objects can as well; no Kevlar curtains nor automatic doors)
 
-  * projectiles and gases: monsters shooting small, fast and sharp things
-    (arrows and bolts from the quiver) and monsters inhaling tiny, slow
-    particles (smells, smoke, fog, poisonous gases)
+  * missiles and gases: monsters shooting small, fast and sharp things
+    (arrows and bolts from the quiver) and monsters inhaling tiny, 
+    slow particles (smoke, fog, poisonous gases)
+    (for simplicity I assume that if projectiles can get through,
+    so can gasses (no self-sealing rubber walls) and the reverse (no vents in walls)
 
   * light: monsters seeing clearly across a tile (light that just leaks
     through a cloth or produces a distorted image though a waterfall
     does not count)
 
-For simplicity I assume that if big objects can move through,
-small objects can as well (no Kevlar curtains nor automatic doors).
-Also, I merged projectiles and gases, assuming that if small objects
-can get through, so can tiny objects (no self-sealing rubber walls)
-and the reverse (no vents in walls).
+For the ultimate KISS, to avoid a separate action of shooting and/or 
+a separate object flag for "tiny/sharp/gaseous", I treat all objects,
+missiles and gases the same.
 
 I can find no such simplifications for light. I only assume that the light
 that carries the picture is in itself too weak to illuminate any tile
@@ -123,7 +125,8 @@ that carries the picture is in itself too weak to illuminate any tile
 Consequently, room lighting and monster field of view calculations
 are very loosely coupled.
 
-Below are tables with examples of different tile kinds.
+Below are tables with examples of different tile kinds, with objects
+and missiles/gasses separated, to illustrate the design space.
 
 The case of tiles that can be shot through and smelled through:
 
