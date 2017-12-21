@@ -2,7 +2,7 @@
 
 ### Ship history
 
-Allure of the Stars (named after a gigantic cruise ship of the early 21st century) was one of the long series of luxurious orbit-to-orbit cruise liners. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity through constant spinning. Fusion reactor in the middle of the axle powering engines protruding far back from the rear plane, a meteor shield at the front. Numerous redundant rechargeable power sources and autonomous life support areas, further reducing the "all in a single can, breathing the same air" space travel discomfort.
+Allure of the Stars (named after a gigantic cruise ship of the early 21st century) was one of the long series of luxurious orbit-to-orbit cruise liners. The ships are produced for 34 years now, one or two per year, depending on economic cycles. Quite an obvious design: a disc just large enough for comfortable artificial gravity through constant spinning. Fusion reactor in the middle of the axle powering engines protruding far back from the rear plane, a meteor shield at the front. Numerous redundant rechargeable power sources and autonomous life support areas, further reducing the "all locked in a single can, breathing the same air" space travel discomfort.
 
 This particular specimen had a meteor shield in the form of a flat, multi-layer. unpressurized cargo bay covering the front plane. Such extra cargo capacity enables long space journeys or opportunistic cargo transport assignments on shorter routes. It also makes the ship much thicker than usually: the length from the tip of the cargo bay to the end of the engines is almost two thirds of the diameter of the disk.
 
