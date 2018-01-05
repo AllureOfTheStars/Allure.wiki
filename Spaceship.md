@@ -2,7 +2,7 @@
 
 ### Ship history
 
-See in-game content for the Victoria-class cruise ships description and a general overview of Allure of the Stars.
+See in-game content for the description of Victoria-class cruise ships and a general overview of Allure of the Stars spaceship.
 
 The ship was produced in a year and a half, 23 years ago, for long cruises to gas giants. It sustained serious structural damage in a docking accident on a low Jupiter orbit after a couple of years of service. A millionaire bought it then and refurbished as his private mobile space island. Affixing engines to a hollowed out asteroid is more stylish, but rolling a big ship in asteroid rubble of various sizes is much cheaper and results in a faster, roughly spindle-shaped unit.
 
