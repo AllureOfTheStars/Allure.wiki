@@ -38,7 +38,7 @@ A tentative draft of areas:
     * Sectors: navigation area with lots of open space and various other equipment for running the ship, captain's and owner's apartments, officer's studios, a common kitchen with no cutlery and an eating room, gym, medical bay.
     * Weapons: fists and clubs.
     * Enemies: animals, as on level 1, but much less, only in remote and closed rooms. One or two mildly deranged unarmed domestic robots.
-* Levels 4--5.5: passenger area (the fraction means its randomly 3--4 or 3--5).
+* Levels 4--5.5: passenger area.
     * Sectors:  cabins and apartments of various sizes, small restaurants, open lounges around lifts. Exceptionally, this area can be entered without a hard fight, using just the welding equipment found on level 1 and the counterattack wave is very weak. On level 4 a big server room with navigation computers. Whomever controls the room, controls the ship engines.
     * Weapons: knives and other implements from the restaurants, TODO: more?
     * Enemies: less, but much stronger animals. Some reprogrammed human robots, some with weak weapons. 
