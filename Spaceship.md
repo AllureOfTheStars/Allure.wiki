@@ -26,7 +26,7 @@ See the alien backstory for what happened to the ship between they took control 
 
 All this is very tentative. Parts of the layout defined in game Cave and Mode content files are final, parts are provisional and will be improved using ideas below.
 
-Allure of the Stars has 40 decks divided thematically into areas, each a few levels deep (currently 1 level deeps and it may stay that way). Each level is divided into sectors (or sections?), between 20 and 80 meters long, most of them 42 meters wide, but a few narrower. All sectors are hermetically sealed, visible on the screen only one at a time (so, in effect, separate levels at the same depth). Some sectors are depressurised and so effectively inaccessible. The mix of the decks and sectors reflects the history of this ship: first a luxury cruise liner, then extravagant private flying island, private trans-jovian space laboratory, alien fortress, alien reconnaissance and transport vessel.
+Allure of the Stars has 40 decks divided thematically into areas, each a few levels deep (currently 1 level deeps and it may stay that way). Each level is divided into sectors (or sections?), between 20 and 80 meters long, most of them 42 meters wide, but a few narrower where the disc gets thinner, some sealed machinery takes space or sectors partially overlap. All sectors are hermetically sealed, visible on the screen only one at a time (so, in effect, separate levels at the same depth). Some sectors are depressurised and so effectively inaccessible. The mix of the decks and sectors reflects the history of this ship: first a luxury cruise liner, then extravagant private flying island, private trans-jovian space laboratory, alien fortress, alien reconnaissance and transport vessel.
 
 A tentative draft of areas:
 
