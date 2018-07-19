@@ -30,15 +30,15 @@ Allure of the Stars has 40 decks divided thematically into areas, each a few lev
 
 A tentative draft of areas:
 
-* Level 1: airlock and nearby stairs to level 2. The level is a buffer against meteor hits, so there are no human cabins and lots of strong doors; the ones around the airlock area are closed and corridors are obstructed, so most of level 1 will be explored after visiting level 2. Double height to fit the water-treatment basins.
+* Level 1: airlocks and a buffer against meteor hits and radiation, so there are no human cabins. Double height to fit the storage and water-treatment basins that act as radiation shields, too.
     * Sectors:  water recycling basins, with plants and water-liking animals, water filters, some chemistry stuff. Life support machinery rooms (for simplicity, breaking these does not ever disrupt life support), various supplies storage rooms.
     * Weapons: fists and clubs.
     * Enemies: animals, most of the assassin type (low HP, high damage, attack from hiding). Most die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they can't open doors, so it's easy to avoid serious danger.
-* Level 2: navigation panels and other areas where space crew officers hang on.
+* Levels 2-3: navigation panels and other areas where space crew officers hang on.
     * Sectors: navigation area with lots of open space and various other equipment for running the ship, captain's and owner's apartments, officer's studios, a common kitchen with no cutlery and an eating room, gym, medical bay.
     * Weapons: fists and clubs.
     * Enemies: animals, as on level 1, but much less, only in remote and closed rooms. One or two mildly deranged unarmed domestic robots.
-* Levels 3--4.5: passenger area (the fraction means its randomly 3--4 or 3--5).
+* Levels 4--5.5: passenger area (the fraction means its randomly 3--4 or 3--5).
     * Sectors:  cabins and apartments of various sizes, small restaurants, open lounges around lifts. Exceptionally, this area can be entered without a hard fight, using just the welding equipment found on level 1 and the counterattack wave is very weak. On level 4 a big server room with navigation computers. Whomever controls the room, controls the ship engines.
     * Weapons: knives and other implements from the restaurants, TODO: more?
     * Enemies: less, but much stronger animals. Some reprogrammed human robots, some with weak weapons. 
