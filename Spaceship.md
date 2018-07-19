@@ -24,9 +24,9 @@ See the alien backstory for what happened to the ship between they took control 
 
 ### Layout
 
-Allure of the Stars has 40 decks divided thematically into areas, each a few levels deep. The precise extent of areas is slightly randomized and some areas may even overlap a bit after the greenery level, but the general order is fixed. Each level is divided into sectors, between 90 and 180 meters long, with fuzzy borders. The layout of the sectors reflects the history of this ship: first a luxury cruise liner, then extravagant private flying island, private trans-jovian space laboratory, alien fortress, alien reconnaissance and transport vessel.
+All this is very tentative. Parts of the layout defined in game Cave and Mode content files are final, parts are provisional and will be improved using ideas below.
 
-The lifts are dead and the lift shafts are inaccessible. There is only one set of aligned stairs from level 1 to level 40, starting close to the airlock on level 1. For security, even decks have the stairs aligned in one position and odd decks in a nearby position, so that closing doors is always enough to separate decks. Some other levels are connected by ad hoc stairs, too, with their respective walls and doors for security. For simplicity, the stairs can never be obstructed or destroyed, so the only way to block them is via walls and doors.
+Allure of the Stars has 40 decks divided thematically into areas, each a few levels deep (currently 1 level deeps and it may stay that way). Each level is divided into sectors (or sections?), between 90 and 180 meters long, hermetically sealed, visible on the screen only one at a time (so, in effect, separate levels at the same depth). The mix of the decks and sectors reflects the history of this ship: first a luxury cruise liner, then extravagant private flying island, private trans-jovian space laboratory, alien fortress, alien reconnaissance and transport vessel.
 
 A tentative draft of areas:
 
