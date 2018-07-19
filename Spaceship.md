@@ -24,7 +24,7 @@ See the alien backstory for what happened to the ship between they took control 
 
 ### Layout
 
-All this is very tentative. Parts of the layout defined in game Cave and Mode content files are final, parts are provisional and will be improved using ideas below.
+All this is very tentative. Parts of the layout defined in game Cave and Mode content files are final, parts are provisional and will be improved using ideas below. Some of this content should be conveyed via places with special tiles with descriptions and/or effects.
 
 Allure of the Stars has 40 decks divided thematically into areas, each a few levels deep (currently 1 level deeps and it may stay that way). Each level is divided into sectors (or sections?), between 20 and 80 meters long, most of them 42 meters wide, but a few narrower where the disc gets thinner, some sealed machinery takes space or sectors partially overlap. All sectors are hermetically sealed, visible on the screen only one at a time (so, in effect, separate levels at the same depth). Some sectors are depressurised and so effectively inaccessible. The mix of the decks and sectors reflects the history of this ship: first a luxury cruise liner, then extravagant private flying island, private trans-jovian space laboratory, alien fortress, alien reconnaissance and transport vessel.
 
@@ -34,7 +34,7 @@ A tentative draft of areas:
     * Sectors:  water recycling basins, with plants and water-liking animals, water filters, some chemistry stuff. Life support machinery rooms (for simplicity, breaking these does not ever disrupt life support), various supplies storage rooms.
     * Weapons: fists and clubs.
     * Enemies: animals, most of the assassin type (low HP, high damage, attack from hiding). Most die if two players hit them at once or one hits them twice; they incapacitate a hero in two blows, but the medical bay is close and they can't open doors, so it's easy to avoid serious danger.
-* Levels 2-3: navigation panels and other areas where space crew officers hang on.
+* Levels 2-3: navigation panels and other areas where space crew officers hang around.
     * Sectors: navigation area with lots of open space and various other equipment for running the ship, captain's and owner's apartments, officer's studios, a common kitchen with no cutlery and an eating room, gym, medical bay.
     * Weapons: fists and clubs.
     * Enemies: animals, as on level 1, but much less, only in remote and closed rooms. One or two mildly deranged unarmed domestic robots.
