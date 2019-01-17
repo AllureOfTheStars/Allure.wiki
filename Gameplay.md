@@ -1,6 +1,6 @@
 ### Game modes
 
-The game involves many different activities: exploration, combat, building defenses, trading. But some people only enjoy a subset of activities and others enjoy increased difficulty through disabling some (no trading, combat without defenses, pure tower defense with automatic combat). It's also easier to learn the game starting with only tactical combat, say.
+The game involves many different activities: exploration, combat, building defenses, trading. But some people only enjoy a subset of activities and others enjoy increased difficulty through disabling some (no trading, combat without defenses, pure base building with automatic combat). It's also easier to learn the game starting with only tactical combat, say.
 
 So the plan is that each of the activities can be disabled (ironman mode; only the absolute essentials are provided, deus ex machina, as the game progresses). Each will also have a fairly generous and deterministic auto-pilot mode, providing as much resources as an experienced player would and perhaps with a bit more visualization and justification than in ironman mode. This gives a few dozen game modes to balance (even ironman modes have to be balanced, since they should be terribly difficult, but not randomly impossible). 
 
